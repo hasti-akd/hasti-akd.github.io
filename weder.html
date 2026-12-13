@@ -1,318 +1,169 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link rel="icon" type="image/png" sizes="32x32" href="image/favicon.png">
-        <title>Hasti Akbarideilami - Portfolio</title>
-        
-        <style>
-            @import url('https://fonts.googleapis.com/css2?family=Nova+Cut&display=swap');
-            @import url('https://fonts.cdnfonts.com/css/georgia');
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weder — Hasti Akbarideilami</title>
+  <meta name="description" content="Weder is a mobile weather app. A case study in research, structure, and interface design.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;700&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="case.css">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="arrow-up-right" viewBox="0 0 16 16">
+      <path d="M4.5 11.5 11.5 4.5M11.5 4.5H6.5M11.5 4.5V9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
 
+  <a class="skip" href="#main">Skip to content</a>
 
-            /* Global Styles */
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html">
+        <span>Hasti Akbarideilami</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html#work">Work</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#photography">Photography</a>
+      </nav>
+      <a class="btn btn-secondary nav-contact" href="index.html#contact">Contact <svg width="16" height="16" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
+    </div>
+  </header>
 
-            *{
-		        margin: 0;
-		        padding: 0;
-			}
+  <main id="main">
+    <div class="wrap">
+      <section class="hero" id="top">
+        <p class="ref"><a href="index.html#work">Selected work</a> / Project 03</p>
+        <p class="ref">00 / Case study</p>
+        <h1>Weather, clearly.</h1>
+        <p class="lede">Weder is a mobile weather app for current conditions, hourly forecasts, and the alerts people need before the day changes.</p>
+        <dl class="facts">
+          <div>
+            <dt>Role</dt>
+            <dd>Research, UX, UI</dd>
+          </div>
+          <div>
+            <dt>Time</dt>
+            <dd>4 weeks</dd>
+          </div>
+          <div>
+            <dt>Prototype</dt>
+            <dd><a href="https://www.figma.com/proto/ekYsv6Kq3LCKGP9RaSE6Mv/Weder?page-id=1075%3A1490&amp;node-id=1076%3A2996&amp;viewport=1816%2C1857%2C0.14&amp;scaling=scale-down&amp;starting-point-node-id=1076%3A2996" target="_blank" rel="noopener noreferrer">View prototype</a></dd>
+          </div>
+        </dl>
 
-            html {
-                scroll-behavior: smooth;
-            }
+        <div class="banner">
+          <div>
+            <p class="ref">Weder / Product design</p>
+            <p class="accent">Ready before the weather turns.</p>
+            <p>A quiet interface for the forecast, the next few hours, and the details that change a plan: humidity, air quality, and alerts.</p>
+          </div>
+        </div>
 
-            /* Header styles */
+        <ol class="chapters">
+          <li>
+            <a href="#overview">
+              <p class="ref">01 / Chapter</p>
+              <p class="chapter-title">Overview</p>
+              <p>A mobile forecast people can read at a glance.</p>
+            </a>
+          </li>
+          <li>
+            <a href="#research">
+              <p class="ref">02 / Chapter</p>
+              <p class="chapter-title">Research</p>
+              <p>What a forecast has to do for three different days.</p>
+            </a>
+          </li>
+          <li>
+            <a href="#structure">
+              <p class="ref">03 / Chapter</p>
+              <p class="chapter-title">Structure</p>
+              <p>Home, alerts, and the menu behind them.</p>
+            </a>
+          </li>
+          <li>
+            <a href="#interface">
+              <p class="ref">04 / Chapter</p>
+              <p class="chapter-title">Interface</p>
+              <p>From low-fidelity frames to the phone screens.</p>
+            </a>
+          </li>
+        </ol>
+      </section>
 
-            header {
-            width: 100%;
-            }
+      <section class="section" id="overview">
+        <p class="ref">01 / Case study</p>
+        <h2 class="section-title">Overview</h2>
+        <p class="section-intro">The forecast, the next hour, and a warning when it matters.</p>
+        <div class="prose">
+          <p>Weder is a weather interface for the phone. It gives real-time updates and alerts, and it keeps hourly forecasts, current conditions, and upcoming conditions in one place.</p>
+          <p>People can also check humidity, allergy levels, and air quality. The idea was a minimal app that still covers a wide range of needs, and stays easy to use.</p>
+        </div>
+      </section>
 
-            nav {
-            height: 176px;
-            display: flex;
-            margin: auto;
-            }
+      <section class="section" id="research">
+        <p class="ref">02 / Case study</p>
+        <h2 class="section-title">Research</h2>
+        <p class="section-intro">Essential features, then the people who need them.</p>
+        <div class="split">
+          <div class="copy">
+            <h3>Personas</h3>
+            <p>I started with primary and secondary research into what a weather app has to include. Personas then made the needs specific, so the design could follow real days rather than a generic forecast.</p>
+            <p>Sara, 55, wants a simple check in the morning and a warning when rain or a shift is coming. John, 40, builds houses and needs hourly detail, plus a longer view, so he can schedule work. Emily, 24, runs outside and wants air quality, UV, and the conditions that change a workout.</p>
+          </div>
+          <figure class="figure">
+            <img src="image/persona.png" alt="Three Weder personas: Sara, 55; John, 40; and Emily, 24, each with a short need and a quote.">
+            <figcaption>Sara, John, and Emily, and what each of them needs from a forecast.</figcaption>
+          </figure>
+        </div>
+      </section>
 
-            .right {
-            font-family: 'Nova Cut', cursive;
-            font-size: 2.8rem;
-            padding-top: 3.7rem;
-            padding-left: 11rem;
-            }
+      <section class="section" id="structure">
+        <p class="ref">03 / Case study</p>
+        <h2 class="section-title">Structure</h2>
+        <p class="section-intro">A small map, so the phone stays easy to move through.</p>
+        <div class="split">
+          <div class="copy">
+            <h3>Sitemap</h3>
+            <p>After the research named the features that mattered, I drew a sitemap for navigation and structure. It was a way to see the flow before any screen was polished.</p>
+            <p>Home holds current info, hourly info, and detail observations such as wind, humidity, sunrise, and sunset. Alert sits beside it. Menu holds outdoor conditions, including health and activities, and a calendar of daily and monthly conditions.</p>
+          </div>
+          <figure class="figure">
+            <img src="image/sitemap2.png" alt="Weder sitemap. Home branches to current info, hourly info, and detail observations. Alert and Menu sit beside Home.">
+            <figcaption>Home, Alert, and Menu.</figcaption>
+          </figure>
+        </div>
+      </section>
 
-            .left {
-            padding-top: 3.8rem;
-            height: 1.3rem;
-            position: relative;
-            }
+      <section class="section" id="interface">
+        <p class="ref">04 / Case study</p>
+        <h2 class="section-title">Interface</h2>
+        <p class="section-intro">Content placed where the research said it belonged.</p>
+        <div class="split">
+          <div class="copy">
+            <h3>Screens</h3>
+            <p>I used the research to decide how content sits in the app, in line with the project goals and the three personas. Low-fidelity wireframes came first. High-fidelity screens followed.</p>
+            <p>The result is a set of phone views for the current condition, hourly detail, air quality and outdoor indexes, notifications, and a daily and monthly calendar.</p>
+            <a class="btn btn-primary" href="https://www.figma.com/proto/ekYsv6Kq3LCKGP9RaSE6Mv/Weder?page-id=1075%3A1490&amp;node-id=1076%3A2996&amp;viewport=1816%2C1857%2C0.14&amp;scaling=scale-down&amp;starting-point-node-id=1076%3A2996" target="_blank" rel="noopener noreferrer">View prototype <svg width="16" height="16" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
+          </div>
+          <figure class="figure">
+            <img src="image/weder3.png" alt="A board of Weder screens: current temperature, air quality, hourly forecast, notifications, and a monthly calendar.">
+            <figcaption>High-fidelity screens for the forecast, indexes, alerts, and calendar.</figcaption>
+          </figure>
+        </div>
+      </section>
 
-            .left a {
-            padding-left: 2rem;
-            font-family: 'Times New Roman';
-            font-size: 1.125rem;
-            color: #202124;
-            text-decoration: none;
-            }
-
-            .left a:first-child {
-            padding-left: 34rem;
-            }
-
-            .line-1 {
-            position: relative;
-            height: 0.174rem;
-            margin-top: 0.55rem;
-            background: #202124;
-            width: 100%;
-            }
-
-            .line-1::before {
-            content: "";
-            position: absolute;
-            top: 0;
-            height: 100%;
-            width: 100%;
-            transform: skew(-30deg);
-            background: #202124;
-            }
-
-            /* main styles */
-
-            main{
-                width: 100%;
-                margin: auto;
-                font-family: 'Times New Roman';
-            }
-           
-            .container1{
-                height: 208px;
-                background-color:#A5BAC6;
-                margin-left: 175px;
-                width: 1100px;
-            }
-
-            .container1 p{
-                text-align: center;
-                font-size: 32px;
-                padding-top: 86px;
-            }
-
-            .container2{
-                height: 495px;
-                margin-top: 15px;
-                background-color:#A5BAC633;
-                margin-left: 175px;
-                width: 1100px;
-            }
-
-            p{
-                font-size: 22px;
-                padding-top: 14px;
-                padding-left: 14px;
-                line-height: 36px;
-            }
-
-            .container2 span{
-                font-size: 20px;
-                padding-left: 80px;
-            }
-            
-            .line-2{
-                height: 2px;
-                margin-top: 8px;
-                background: #202124;
-                width: 40px;
-                margin-left: 14px;
-            }
-
-            .container3{
-                margin-top: 15px;
-                background-color: #ffff;
-                margin-left: 175px;
-                width: 1100px;
-            }
-
-            .container3 a{ 
-                margin-left: 498px;           
-                font-size: 18px;
-                border: 1px solid #202124;
-                cursor: pointer;
-                padding: 20px 24px;
-                text-decoration: none;
-                color: inherit;
-            }
-
-            .top a{
-                float: right;
-                margin-right: 175px;
-                color:#5A5959;
-                font-size: 14px;
-                font-weight: 400;
-                line-height: 19px;
-                padding-bottom: 28px;
-                text-decoration: underline;
-                text-underline-offset: 6px;
-                cursor: pointer;
-            }
-
-            /* footer styles */
-
-            footer{
-                width: 100%;
-                height: 176px;
-                margin: auto;
-                text-align: center;
-            }
-
-            footer p{
-                padding-top: 30px;
-                font-family: 'Times New Roman';
-                font-size: 16px;
-                clear: right; 
-            }
-            
-            footer img{
-                padding-top: 25px;
-                padding-left: 5px;
-            }
-
-            /* Responsive Design */
-                        
-            @media screen and (max-width: 1200px) {
-
-            .left a {
-            padding-left: 2.25rem;
-            }
-
-            .left a:first-child {
-            padding-left: 18.7rem;
-            }
-
-            }
-
-            @media screen and (max-width: 1000px) {
-
-            .left a {
-            padding-left: 1.6rem;
-            }
-
-            .left a:first-child {
-            padding-left: 8.7rem;
-            }
-
-            }
-
-            @media screen and (max-width: 768px) {
-            nav {
-                flex-direction: row;
-                height: auto;
-                align-items: center;
-            }
-
-            .right {
-                padding-top: 4rem;
-                padding-left: 2.1rem;
-                font-size: 1.8rem;
-                text-align: center;
-            }
-
-            .left {
-                padding-top: 1.8rem;
-                height: auto;
-                position: static;
-                display: flex;
-                align-items: center;
-                justify-content: center;
-                flex-wrap: wrap;
-                margin-top: 0.62rem;
-            }
-
-            .left a{
-                font-size: 1rem;
-                padding-left: 1.12rem;
-            }
-
-            .left a:first-child {
-                padding-left: 2.25rem;
-            }
-
-            .line-1 {
-                margin-top: 0.625rem;
-                height: 0.12rem;
-            }
-
-            .line-1::before {
-                width: 100%;
-                left: 0;
-                transform: skew(-30deg, 0deg);
-                height: 0.1rem;
-            } 
-
-            }   
-            
-    </style>
-    </head>
-    <body>
-        <header id="section-1">
-            <nav>
-                <div class="right">H</div>
-                <div class="left">
-                    <a href="./">Home</a>
-                    <a href="./portfolio">Portfolio</a>
-                    <a href="./about">About</a>
-                    <a href="./photography">Photography</a>
-                    <a href="./contact">Contact</a>
-                    <div class="line-1"></div>
-                </div>
-            </nav>
-        </header>
-        <main>
-            <div class="container1">
-                <p>Weder</p>
-            </div>
-            <div class="container2">
-                <p style="font-size: 24px;">Project Overview</p>
-                <div class="line-2"></div>
-                <p>This weather forecast interface is optimized for mobile devices, providing real-time weather updates and alerts.</p>
-
-                <br><p>Users can easily access a variety of weather information including detailed hourly forecasts, current and upcoming conditions, and important metrics like humidity, allergy levels, and air quality index.</p>
-                    
-                <br><p>My idea was to create a minimalistic yet intuitive and user-friendly app that caters to a wide range of needs and enhances the user experience.</p>
-                <p style="margin-top: 25px;">Role <span>Research, UX, UI</span></p> 
-                <p>Time<span>4 weeks</span></p>
-            </div>
-            <div class="container3">
-                <p style="font-size: 24px; padding-left: 14px;">Design Process</p>
-                <div class="line-2"></div>
-                <p style="font-size: 24px;">Research</p>
-                <p>I initiated the project by conducting comprehensive primary and secondary research to uncover the essential features of a weather forecast app. To ensure that the app meets the needs and requirements of users, I employed the personas technique to gain a deeper understanding of the user's needs, preferences, and behaviors. This allowed me to tailor the design and development of the app to better suit the users' needs.</p>
-                <br><p style="font-size: 24px;">Personas</p><br>
-                <img style=" width: 1090px;" src="image/persona.png">
-                <br>
-                <p style="font-size: 24px;">Sitemap</p>
-                <p>After carefully identifying the most vital features for the app through my research, I created a detailed sitemap that outlines the navigation and structure of the app. This helped me to visualize the flow of the app and ensure that it was easy for users to navigate.
-                    <br>The sitemap is presented below for your reference.</p>
-                <br>
-                <img style="width: 1058px;" src="image/sitemap2.png"><br>
-                <p style="font-size: 24px;">Wireframes</p>
-                <p>Armed with the insights gathered during the research and design process, I began to make strategic decisions on how to organize the content within the Weder app, aligning with the project goals and user needs.</p><br>
-                <p style="margin-bottom: 50px;">I began the design process with low-fidelity wireframes, and then progressed to creating high-fidelity designs.</p>
-                <a href="https://www.figma.com/proto/ekYsv6Kq3LCKGP9RaSE6Mv/Weder?page-id=1075%3A1490&node-id=1076%3A2996&viewport=1816%2C1857%2C0.14&scaling=scale-down&starting-point-node-id=1076%3A2996
-                    ">VIEW PROTOTYPE</a>
-                <img style=" width: 1090px; margin-top: 60px;" src="image/weder3.png">
-                <br>
-            </div><br>
-            <div class="top">
-                <a href="#section-1">Back To Top</a>
-            </div>
-        </main>
-        <footer>
-            <p>Let get in touch!</p>
-            <a href="mailto:hasti.akbarideilami@gmail.com"><img src="image/email.png"></a>
-            <a href="https://github.com/hasti-akd"><img src="image/github.svg"></a>
-            <a href="https://www.linkedin.com/in/hasti-akbarideilami/"><img width=27px; hiegh=27px; src="image/linkedin.svg"></a>
-            <p>Copyright © 2022 Hasti Akbarideilami.</p>
-        </footer>
-    </body>
+      <footer class="site-footer">
+        <p>Weder. <a href="index.html#work">Back to selected work</a>.</p>
+        <p><a href="archive/weder.html">2022 archive</a></p>
+      </footer>
+    </div>
+  </main>
+</body>
 </html>

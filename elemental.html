@@ -1,311 +1,162 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link rel="icon" type="image/png" sizes="32x32" href="image/favicon.png">
-        <title>Hasti Akbarideilami - Portfolio</title>
-        
-        <style>
-            @import url('https://fonts.googleapis.com/css2?family=Nova+Cut&display=swap');
-            @import url('https://fonts.cdnfonts.com/css/georgia');
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Elemental — Hasti Akbarideilami</title>
+  <meta name="description" content="A redesign of Elemental, the University of Toronto mental health magazine, from one page into a multi-page site.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;700&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="case.css">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="arrow-up-right" viewBox="0 0 16 16">
+      <path d="M4.5 11.5 11.5 4.5M11.5 4.5H6.5M11.5 4.5V9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
 
+  <a class="skip" href="#main">Skip to content</a>
 
-            /* Global Styles */
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html">
+        <span>Hasti Akbarideilami</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html#work">Work</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#photography">Photography</a>
+      </nav>
+      <a class="btn btn-secondary nav-contact" href="index.html#contact">Contact <svg width="16" height="16" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
+    </div>
+  </header>
 
-            *{
-		        margin: 0;
-		        padding: 0;
-			}
+  <main id="main">
+    <div class="wrap">
+      <section class="hero" id="top">
+        <p class="ref"><a href="index.html#work">Selected work</a> / Project 05</p>
+        <p class="ref">00 / Case study</p>
+        <h1>Room for a whole magazine.</h1>
+        <p class="lede">A redesign of Elemental, the University of Toronto mental health magazine, from one long page into a site that can hold issues, search, and an archive.</p>
+        <dl class="facts">
+          <div>
+            <dt>Role</dt>
+            <dd>Research, UX, UI</dd>
+          </div>
+          <div>
+            <dt>Time</dt>
+            <dd>6 weeks</dd>
+          </div>
+          <div>
+            <dt>Prototype</dt>
+            <dd><a href="https://www.figma.com/file/p1deDKCUTGIgAsiJCMwV9a/Elemental-Magazine?node-id=0%3A1&amp;t=yUSWy0AONepOVnTJ-0" target="_blank" rel="noopener noreferrer">View prototype</a></dd>
+          </div>
+        </dl>
 
-            html {
-                scroll-behavior: smooth;
-            }
+        <div class="banner">
+          <div>
+            <p class="ref">Elemental / Web design</p>
+            <p class="accent">Find the issue, then the article.</p>
+            <p>The original site jumped between sections on a single page. That works for a short story. It gets in the way of a magazine.</p>
+          </div>
+        </div>
 
-            /* Header styles */
+        <ol class="chapters">
+          <li>
+            <a href="#overview">
+              <p class="ref">01 / Chapter</p>
+              <p class="chapter-title">Overview</p>
+              <p>Why one page was not enough.</p>
+            </a>
+          </li>
+          <li>
+            <a href="#research">
+              <p class="ref">02 / Chapter</p>
+              <p class="chapter-title">Research</p>
+              <p>Pain points on the existing magazine site.</p>
+            </a>
+          </li>
+          <li>
+            <a href="#structure">
+              <p class="ref">03 / Chapter</p>
+              <p class="chapter-title">Structure</p>
+              <p>Issues, articles, search, and an archive.</p>
+            </a>
+          </li>
+          <li>
+            <a href="#interface">
+              <p class="ref">04 / Chapter</p>
+              <p class="chapter-title">Interface</p>
+              <p>Pages for desktop, tablet, and mobile.</p>
+            </a>
+          </li>
+        </ol>
+      </section>
 
-            header {
-            width: 100%;
-            }
+      <section class="section" id="overview">
+        <p class="ref">01 / Case study</p>
+        <h2 class="section-title">Overview</h2>
+        <p class="section-intro">A university magazine that had outgrown a single page.</p>
+        <div class="prose">
+          <p>Elemental is the official mental health magazine at the University of Toronto. The site I started from was one page, with links that jumped to each section. That is a fast way to reach a short block of content. It also keeps the structure simple, and it struggles once the content is an issue, an archive, and a set of articles.</p>
+          <p>I redesigned it as a multi-page site for desktop, tablet, and mobile, so people can find what they need and the magazine can hold more.</p>
+        </div>
+      </section>
 
-            nav {
-            height: 176px;
-            display: flex;
-            margin: auto;
-            }
+      <section class="section" id="research">
+        <p class="ref">02 / Case study</p>
+        <h2 class="section-title">Research</h2>
+        <p class="section-intro">Read the current site before drawing the next one.</p>
+        <div class="prose">
+          <p>I went through the existing website for pain points. The review turned up six areas to improve, and I looked for a response to each.</p>
+          <p>Among them: there was no search, no way to sort or filter, and no way to preview a table of contents before downloading an issue. Those gaps made a magazine harder to browse than it needed to be.</p>
+        </div>
+      </section>
 
-            .right {
-            font-family: 'Nova Cut', cursive;
-            font-size: 2.8rem;
-            padding-top: 3.7rem;
-            padding-left: 11rem;
-            }
+      <section class="section" id="structure">
+        <p class="ref">03 / Case study</p>
+        <h2 class="section-title">Structure</h2>
+        <p class="section-intro">Give each kind of content a place.</p>
+        <div class="split">
+          <div class="copy">
+            <h3>Sitemap</h3>
+            <p>I organized the information around usefulness, usability, and how friendly it is to someone looking for a piece. A sitemap then showed the layout before the interface.</p>
+            <p>Home leads to about, the current issue, featured articles, the archive, and contact. Search has its own results. Social links sit beside it. Full issues and selected articles open on Issuu.</p>
+          </div>
+          <figure class="figure">
+            <img src="image/sitemap3.jpg" alt="Elemental sitemap. Home branches to About, Current Issue, Featured Articles, Archive, and Contact. Search and social links sit beside Home.">
+            <figcaption>Home, search, and the paths into an issue or an article.</figcaption>
+          </figure>
+        </div>
+      </section>
 
-            .left {
-            padding-top: 3.8rem;
-            height: 1.3rem;
-            position: relative;
-            }
+      <section class="section" id="interface">
+        <p class="ref">04 / Case study</p>
+        <h2 class="section-title">Interface</h2>
+        <p class="section-intro">Wireframes first, then the pages people browse.</p>
+        <div class="split">
+          <div class="copy">
+            <h3>Screens</h3>
+            <p>I used the research to structure the content, then drew low-fidelity wireframes. The interface and high-fidelity screens came after that.</p>
+            <p>The redesign includes an issue page, sort and filter, search results, an archive of past issues, a contact form, and a phone layout with the same jobs.</p>
+            <a class="btn btn-primary" href="https://www.figma.com/file/p1deDKCUTGIgAsiJCMwV9a/Elemental-Magazine?node-id=0%3A1&amp;t=yUSWy0AONepOVnTJ-0" target="_blank" rel="noopener noreferrer">View prototype <svg width="16" height="16" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
+          </div>
+          <figure class="figure">
+            <img src="image/elemental3.png" alt="Elemental screens for an issue, filtering, search results, past issues, contact, and a narrow phone layout.">
+            <figcaption>Issue, filter, search, archive, contact, and mobile.</figcaption>
+          </figure>
+        </div>
+      </section>
 
-            .left a {
-            padding-left: 2rem;
-            font-family: 'Times New Roman';
-            font-size: 1.125rem;
-            color: #202124;
-            text-decoration: none;
-            }
-
-            .left a:first-child {
-            padding-left: 34rem;
-            }
-
-            .line-1 {
-            position: relative;
-            height: 0.174rem;
-            margin-top: 0.55rem;
-            background: #202124;
-            width: 100%;
-            }
-
-            .line-1::before {
-            content: "";
-            position: absolute;
-            top: 0;
-            height: 100%;
-            width: 100%;
-            transform: skew(-30deg);
-            background: #202124;
-            }
-
-            /* main styles */
-
-            main{
-                width: 100%;
-                margin: auto;
-                font-family: 'Times New Roman';
-            }
-           
-            .container1{
-                height: 208px;
-                background-color:#AAB3B7;
-                margin-left: 175px;
-                width: 1100px;
-            }
-
-            .container1 p{
-                text-align: center;
-                font-size: 32px;
-                padding-top: 86px;
-            }
-
-            .container2{
-                height: 535px;
-                margin-top: 15px;
-                background-color:#AAB3B733;
-                margin-left: 175px;
-                width: 1100px;
-            }
-
-            p{
-                font-size: 22px;
-                padding-top: 14px;
-                padding-left: 14px;
-                line-height: 36px;
-            }
-
-            .container2 span{
-                font-size: 20px;
-                padding-left: 80px;
-            }
-            
-            .line-2{
-                height: 2px;
-                margin-top: 8px;
-                background: #202124;
-                width: 40px;
-                margin-left: 14px;
-            }
-
-            .container3{
-                margin-top: 15px;
-                background-color: #ffff;
-                margin-left: 175px;
-                width: 1100px;
-            }
-
-            .container3 a{ 
-                margin-left: 498px;           
-                font-size: 18px;
-                border: 1px solid #202124;
-                cursor: pointer;
-                padding: 20px 24px;
-                text-decoration: none;
-                color: inherit;
-            }
-
-            .top a{
-                float: right;
-                margin-right: 175px;
-                color:#5A5959;
-                font-size: 14px;
-                font-weight: 400;
-                line-height: 19px;
-                padding-bottom: 28px;
-                text-decoration: underline;
-                text-underline-offset: 6px;
-                cursor: pointer;
-            }
-
-            /* footer styles */
-
-            footer{
-                width: 100%;
-                height: 176px;
-                margin: auto;
-                text-align: center;
-            }
-
-            footer p{
-                padding-top: 30px;
-                font-family: 'Times New Roman';
-                font-size: 16px;
-                clear: right; 
-            }
-            
-            footer img{
-                padding-top: 25px;
-                padding-left: 5px;
-            }
-
-            /* Responsive Design */
-                        
-            @media screen and (max-width: 1200px) {
-
-            .left a {
-            padding-left: 2.25rem;
-            }
-
-            .left a:first-child {
-            padding-left: 18.7rem;
-            }
-
-            }
-
-            @media screen and (max-width: 1000px) {
-
-            .left a {
-            padding-left: 1.6rem;
-            }
-
-            .left a:first-child {
-            padding-left: 8.7rem;
-            }
-
-            }
-
-            @media screen and (max-width: 768px) {
-            nav {
-                flex-direction: row;
-                height: auto;
-                align-items: center;
-            }
-
-            .right {
-                padding-top: 4rem;
-                padding-left: 2.1rem;
-                font-size: 1.8rem;
-                text-align: center;
-            }
-
-            .left {
-                padding-top: 1.8rem;
-                height: auto;
-                position: static;
-                display: flex;
-                align-items: center;
-                justify-content: center;
-                flex-wrap: wrap;
-                margin-top: 0.62rem;
-            }
-
-            .left a{
-                font-size: 1rem;
-                padding-left: 1.12rem;
-            }
-
-            .left a:first-child {
-                padding-left: 2.25rem;
-            }
-
-            .line-1 {
-                margin-top: 0.625rem;
-                height: 0.12rem;
-            }
-
-            .line-1::before {
-                width: 100%;
-                left: 0;
-                transform: skew(-30deg, 0deg);
-                height: 0.1rem;
-            } 
-
-            }   
-            
-    </style>
-    </head>
-    <body>
-        <header id="section-1">
-            <nav>
-                <div class="right">H</div>
-                <div class="left">
-                    <a href="./">Home</a>
-                    <a href="./portfolio">Portfolio</a>
-                    <a href="./about">About</a>
-                    <a href="./photography">Photography</a>
-                    <a href="./contact">Contact</a>
-                    <div class="line-1"></div>
-                </div>
-            </nav>
-        </header>
-        <main>
-            <div class="container1">
-                <p>Elemental</p>
-            </div>
-            <div class="container2">
-                <p style="font-size: 24px;">Project Overview</p>
-                <div class="line-2"></div>
-                <p>Elemental, the official mental health magazine at the University of Toronto, features a streamlined one-page design with navigation links for convenient section access. The use of navigation links on websites provides a quick and direct way for users to jump to specific sections, making it easier for them to find what they are looking for. However, this design approach has its limitations. The structure of websites is limited to shorter and simpler sections, making it difficult to handle more complex content and information. This can sometimes result in a sub-optimal user experience, as users may struggle to find what they need and navigate the website effectively. </p>
-                <br><p>I redesigned the website to address pain points and improve user experience. The new multi-page design is optimized for desktop, tablet, and mobile devices, leading to ease of use and improved efficiency.</p>         
-                <p style="margin-top: 25px;">Role <span>Research, UX, UI</span></p> 
-                <p>Time<span>6 weeks</span></p>
-            </div>
-            <div class="container3">
-                <p style="font-size: 24px; padding-left: 14px;">Design Process</p>
-                <div class="line-2"></div>
-                <p style="font-size: 24px;">Research</p>
-                <p>I thoroughly analyzed the website to identify pain points and enhance user experience. The analysis revealed six improvement areas and I worked to find the best solutions for each. 
-                    <br>For instance, some of the issues encountered were missing features such as a search bar, sorting and filtering options, and the inability to preview the table of contents before downloading.</p>
-                <br>
-                <p style="font-size: 24px;">Sitemap</p>
-                <p>I structured the website's information based on usefulness, usability, and user-friendliness, as determined by my research.
-                    <br>A visual sitemap was then created to outline the site's layout and content.</p>
-                    <br>
-                <img style=" width: 1058px;" src="image/sitemap3.jpg"><br>
-                <p style="font-size: 24px;">Wireframes</p>
-                <p style="margin-bottom:50px;">Using my accumulated knowledge, I structured Elemental's website content to align with project goals. First, I created low-fidelity wireframes, then moved on to designing the UI and creating high-fidelity wireframes.</p>
-                <a href="https://www.figma.com/file/p1deDKCUTGIgAsiJCMwV9a/Elemental-Magazine?node-id=0%3A1&t=yUSWy0AONepOVnTJ-0">VIEW PROTOTYPE</a>
-                <img style="margin-top: 60px; width: 1090px;" src="image/elemental3.png">
-            </div><br>
-            <div class="top">
-                <a href="#section-1">Back To Top</a>
-            </div>
-        </main>
-        <footer>
-            <p>Let get in touch!</p>
-            <a href="mailto:hasti.akbarideilami@gmail.com"><img src="image/email.png"></a>
-            <a href="https://github.com/hasti-akd"><img src="image/github.svg"></a>
-            <a href="https://www.linkedin.com/in/hasti-akbarideilami/"><img width=27px; hiegh=27px; src="image/linkedin.svg"></a>
-            <p>Copyright © 2022 Hasti Akbarideilami.</p>
-        </footer>
-    </body>
+      <footer class="site-footer">
+        <p>Elemental. <a href="index.html#work">Back to selected work</a>.</p>
+        <p><a href="archive/elemental.html">2022 archive</a></p>
+      </footer>
+    </div>
+  </main>
+</body>
 </html>

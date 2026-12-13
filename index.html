@@ -1,415 +1,176 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" type="image/png" sizes="32x32" href="image/favicon.png">
-<title>Hasti Akbarideilami - Portfolio</title>
-
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Nova+Cut&display=swap');
-@import url('https://fonts.cdnfonts.com/css/georgia');
-
-
-/* Global Styles */
-
-*{
-    margin: 0;
-    padding: 0;
-}
-
-/* Header styles */
-
-header {
-width: 100%;
-}
-
-nav {
-height: 176px;
-display: flex;
-margin: auto;
-}
-
-.right {
-font-family: 'Nova Cut', cursive;
-font-size: 2.8rem;
-padding-top: 3.7rem;
-padding-left: 11rem;
-}
-
-.left {
-padding-top: 3.8rem;
-height: 1.3rem;
-position: relative;
-}
-
-.left a {
-padding-left: 2rem;
-font-family: 'Times New Roman';
-font-size: 1.125rem;
-color: #202124;
-text-decoration: none;
-}
-
-.left a:first-child {
-padding-left: 34rem;
-}
-
-.line-1 {
-position: relative;
-height: 0.174rem;
-margin-top: 0.55rem;
-background: #202124;
-width: 100%;
-}
-
-.line-1::before {
-content: "";
-position: absolute;
-top: 0;
-height: 100%;
-width: 100%;
-transform: skew(-30deg);
-background: #202124;
-}
-
-/* main styles */
-
-main{
-    width: 100%;
-    margin: auto;
-}
-
-h1{
-    font-family: 'Georgia', sans-serif;
-    font-size: 36px;
-    padding-top: 90px;
-    padding-left: 176px;
-}
-section p{
-    padding-top: 58px;
-    padding-left: 176px;
-    font-family: 'Times New Roman';
-    font-size: 28px;
-    line-height: 36px;
-}
-
-.container1 p, .container1 a{
-    font-family: 'Georgia', sans-serif;
-    font-size: 28px;
-    padding-top: 45px;
-    padding-left: 176px;
-    color: inherit;
-}
-
-.line-2{
-    height: 2px;
-    margin-top: 8px;
-    background: #202124;
-    width: 70px;
-    margin-left: 176px;
-}
-
-.innerContainer11 {
-    width: 702px;
-    height: 654px;
-    background-color: #CFCBBA4D;
-    margin-left: 175px;
-    margin-top: 46px;
-}
-
-.innerContainer11 img{
-    width: 650px;
-    height: 568px;
-    padding-left: 26px;
-    padding-top: 43px;
-}
-
-.innerContainer12{
-    width: 373px;
-    height: 654px;
-    margin-left: 15px;
-    background-color: #CFCBBA;
-    margin-top: 46px;
-    font-family: 'Times New Roman';
-    font-size: 26px;
-    line-height: 36px;
-}
-
-.innerContainer12 p{
-    padding-left: 41px;
-}
-
-.innerContainer12 a{
-    margin-left: 2.1rem;
-    font-size: 18px;
-    border: 1px solid #202124;
-    cursor: pointer;
-    padding: 16px 33px;
-    text-decoration: none;
-}
-
-.innerContainer21 {
-    height: 622px;
-    margin-top: 60px;
-    background-color: #F2E2DA;
-}
-
-.innerContainer21 img{
-    width: 702px;
-    height: 622px;
-    padding: 0px 0px;
-}
-
-.innerContainer22{
-    height: 622px;
-    background-color: #DFB4A8;
-    margin-top: 60px;
-}
-
-.container2{
-    text-align: center;  
-}
-
-.container2 a{               
-    font-size: 22px;
-    text-decoration: underline;
-    text-decoration-thickness: 2px;
-    text-underline-offset: 8px;
-    cursor: pointer;
-    color: inherit;
-}
-
-/* footer styles */
-
-footer{
-    width: 100%;
-    height: 176px;
-    margin: auto;
-    text-align: center;
-    margin-top: 62px;
-}
-
-footer p{
-    padding-top: 30px;
-    font-family: 'Times New Roman';
-    font-size: 16px;
-    
-}
-
-footer img{
-    padding-top: 25px;
-    padding-left: 5px;
-}
-
-/* Responsive Design */
-
-@media screen and (max-width: 1200px) {
-
-.left a {
-padding-left: 2.25rem;
-}
-
-.left a:first-child {
-padding-left: 18.7rem;
-}
-
-.innerContainer11,
-.innerContainer12 {
-    width: 90%;
-    height: auto;
-}
-
-.innerContainer11 img {
-    padding:  20px 12px;
-    width: 94%;
-    height: auto;
-}
-
-.innerContainer12 p:nth-child(2) {
-    margin-bottom: 20% !important;
-}
-
-}
-
-@media screen and (max-width: 1000px) {
-
-.left a {
-padding-left: 1.6rem;
-}
-
-.left a:first-child {
-padding-left: 8.7rem;
-}
-
-.innerContainer12 p:nth-child(2) {
-    margin-bottom: 10% !important;
-}
-
-}
-
-@media screen and (max-width: 768px) {
-nav {
-    flex-direction: row;
-    height: auto;
-    align-items: center;
-}
-
-.right {
-    padding-top: 4rem;
-    padding-left: 2.1rem;
-    font-size: 1.8rem;
-    text-align: center;
-}
-
-.left {
-    padding-top: 1.8rem;
-    height: auto;
-    position: static;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-wrap: wrap;
-    margin-top: 0.62rem;
-}
-
-.left a{
-    font-size: 1rem;
-    padding-left: 1.12rem;
-}
-
-.left a:first-child {
-    padding-left: 2.25rem;
-}
-
-.line-1 {
-    margin-top: 0.625rem;
-    height: 0.12rem;
-}
-
-.line-1::before {
-    width: 100%;
-    left: 0;
-    transform: skew(-30deg, 0deg);
-    height: 0.1rem;
-}
-
-
-h1{
-    padding-left: 2.1rem;
-    font-size: 	1.75rem;
-}
-
-section p{
-    padding-left: 2.1rem;
-    font-size: 1.375rem;
-}
-
-.container1 p{
-    padding-left: 2.1rem;
-    font-size: 1.625rem;
-}
-
-.line-2{
-    margin-left: 2.1rem;
-}
-
-
-.container11 {
-    flex-direction: column;
-}
-
-.innerContainer11,
-.innerContainer12 {
-    width: 90%;
-    margin: 1.5rem;
-    margin-bottom: 5px !important;
-    height: auto;
-}
-
-.innerContainer11 img {
-    padding:  20px 12px;
-    width: 94%;
-    height: auto;
-}
-
-.innerContainer12 p:nth-child(2) {
-    margin-bottom: 10% !important;
-}
-
-.innerContainer12{
-    height: 300px;
-    margin-top: 2px !important;
-}   
-
-.innerContainer12 p{
-    font-size: 	22px !important;
-}   
-
-.innerContainer12 a{
-    font-size: 	16px !important;
-}   
-
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hasti Akbarideilami — Portfolio</title>
+  <meta name="description" content="Hasti Akbarideilami is a product designer in Toronto. Selected work in product, web, and design systems.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;700&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="home.css">
 </head>
 <body>
-<header>
-<nav>
-    <div class="right">H</div>
-    <div class="left">
-        <a href="./">Home</a>
-        <a href="./portfolio">Portfolio</a>
-        <a href="./about">About</a>
-        <a href="./photography">Photography</a>
-        <a href="./contact">Contact</a>
-        <div class="line-1"></div>
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="arrow-up-right" viewBox="0 0 16 16">
+      <path d="M4.5 11.5 11.5 4.5M11.5 4.5H6.5M11.5 4.5V9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="arrow-down" viewBox="0 0 16 16">
+      <path d="M8 3.5v9M4.5 9 8 12.5 11.5 9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#top">
+        <span>Hasti Akbarideilami</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#photography">Photography</a>
+      </nav>
+      <a class="btn btn-secondary nav-contact" href="#contact">Contact <svg width="16" height="16" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
     </div>
-</nav>
-</header>
-<main>
-<section>
-    <h1>Hello, I'm Hasti.</h1>
-    <p>A passionate, data-driven product designer with an engineering perspective.</p>
-    <p>I find joy in turning ideas into thoughtful designs that make everyday experiences a little better.</p>
-    <p>I believe great design should be usable, accessible, and beautiful. All three, always.</p>
-    <br><br>
-</section>
-<div class="container1">
-    <p>My recent work</p>
-    <div class="line-2"></div>
-        <div class='container11' style="display:flex;">
-        <div class="innerContainer11 innerContainer21">
-            <img src="image/portfolio2.png">
+  </header>
+
+  <main id="main">
+    <section class="home-hero wrap" id="top">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Product designer / Toronto</p>
+      <h1>
+        <span class="display-title">Designing for</span>
+        <span class="display-accent">everyday life.</span>
+      </h1>
+      <p class="lede">Hi, I'm Hasti. A passionate, data-driven product designer with an engineering perspective. I find joy in turning ideas into thoughtful designs that make everyday experiences a little better. I believe great design should be usable, accessible, and beautiful. All three, always.</p>
+      <a class="btn btn-primary" href="#work">Explore my work <svg width="16" height="16" aria-hidden="true"><use href="#arrow-down"/></svg></a>
+      <hr class="rule">
+    </section>
+
+    <section class="work wrap" id="work">
+      <div class="work-head">
+        <div>
+          <p class="ref">01 / Portfolio</p>
+          <h2 class="section-title">Selected work</h2>
         </div>
-        <div class="innerContainer12 innerContainer22">
-            <p>Behind My Portfolio</p>
-            <p style="margin-bottom: 90%; font-size: 24px;">Exploring the design system behind my future portfolio</p>
-            <a href="./BehindMyPortfolio.html">READ MORE</a>
+      </div>
+
+      <div class="feature-grid">
+        <a class="project-card" href="https://www.figma.com/proto/IAmRy7G1OobbimwdI612Pg/Redesign-Portfolio?node-id=136-3&amp;p=f&amp;t=wK7uG6ly4fc7Q1bF-0&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=136%3A2" target="_blank" rel="noopener noreferrer">
+          <div class="card-cover system">
+            <div class="cover-tags"><span>Project 01</span><span>Design system</span></div>
+            <p class="cover-title">Website<br>Design System</p>
+          </div>
+          <h3 class="heading-card">Behind My Portfolio</h3>
+          <p>Exploring the design system behind my portfolio.</p>
+          <span class="btn btn-text">View case study <svg width="16" height="16" aria-hidden="true"><use href="#arrow-up-right"/></svg></span>
+        </a>
+        <a class="project-card" href="belight.html" target="_blank" rel="noopener noreferrer">
+          <div class="card-cover paper photo">
+            <div class="cover-tags"><span>Project 02</span><span>Web design</span></div>
+            <img src="image/belight.png" alt="BeLight magazine homepage, with illustrated articles in an editorial grid.">
+          </div>
+          <h3 class="heading-card">BeLight</h3>
+          <p>A mental health magazine website.</p>
+          <span class="btn btn-text">View case study <svg width="16" height="16" aria-hidden="true"><use href="#arrow-up-right"/></svg></span>
+        </a>
+      </div>
+
+      <div class="more-projects">
+        <div class="more-label">
+          <span>More projects</span>
+          <span class="case-label">Case studies</span>
         </div>
-    </div>
-    <div class='container11' style="display:flex;">
-        <div class="innerContainer11">
-            <img src="image/belight.png">
+        <a class="project-row" href="weder.html" target="_blank" rel="noopener noreferrer">
+          <span class="index">03</span>
+          <span class="name">Weder</span>
+          <span class="desc">Mobile weather forecasts &amp; alerts</span>
+          <span class="action"><span class="wide-label">View project</span><span class="narrow-label">View</span> <svg width="16" height="16" aria-hidden="true"><use href="#arrow-up-right"/></svg></span>
+        </a>
+        <a class="project-row" href="wordle.html" target="_blank" rel="noopener noreferrer">
+          <span class="index">04</span>
+          <span class="name">Wordle</span>
+          <span class="desc">Responsive web game</span>
+          <span class="action"><span class="wide-label">View project</span><span class="narrow-label">View</span> <svg width="16" height="16" aria-hidden="true"><use href="#arrow-up-right"/></svg></span>
+        </a>
+        <a class="project-row" href="elemental.html" target="_blank" rel="noopener noreferrer">
+          <span class="index">05</span>
+          <span class="name">Elemental</span>
+          <span class="desc">Multi-page website redesign</span>
+          <span class="action"><span class="wide-label">View project</span><span class="narrow-label">View</span> <svg width="16" height="16" aria-hidden="true"><use href="#arrow-up-right"/></svg></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="about-band" id="about">
+      <div class="wrap about-grid">
+        <div>
+          <p class="ref">02 / About</p>
+          <h2 class="section-title">An engineer's eye<br>for design</h2>
         </div>
-        <div class="innerContainer12">
-            <p>BeLight</p>
-            <p style="margin-bottom: 370px; font-size: 24px;">A mental health magazine website</p>
-            <a href="./belight">READ MORE</a>
+        <div class="about-copy">
+          <p>I'm a product designer based in Toronto, originally from Iran. I'm curious about people, how they think, and the little details that shape their experiences. I love turning those observations into thoughtful designs that make everyday experiences a little better.</p>
+          <p>With a background in Computer Engineering, a Master's in Machine Intelligence and Robotics, and a postgraduate certificate in Web Development and Design, I bring together analytical thinking, technical knowledge, and creativity.</p>
+          <p>I also enjoy getting hands-on with code and exploring how AI can shape smarter, more efficient UI systems without compromising quality or precision.</p>
         </div>
-    </div>
-</div>
-<br><br>
-<div style="margin: auto;" class="container2">
-    <a href="./portfolio">View More Projects</a>
-</div>
-</main>
-<footer>
-<p>Let get in touch!</p>
-<a href="mailto:hasti.akbarideilami@gmail.com"><img src="image/email.png"></a>
-<a href="https://github.com/hasti-akd"><img src="image/github.svg"></a>
-<a href="https://www.linkedin.com/in/hasti-akbarideilami/"><img width=27px; hiegh=27px; src="image/linkedin.svg"></a>
-<p>Copyright © 2022 Hasti Akbarideilami.</p>
-</footer>
+      </div>
+    </section>
+
+    <section class="photo-section wrap" id="photography">
+      <div class="photo-copy">
+        <p class="ref">03 / Photography</p>
+        <h2 class="section-title">Life through<br>my lens</h2>
+        <p>A collection of photographs from places I've explored.</p>
+        <span class="btn btn-text is-disabled" aria-disabled="true">View photography <svg width="16" height="16" aria-hidden="true"><use href="#arrow-up-right"/></svg></span>
+      </div>
+      <div class="photo-frame">
+        <img src="image/photography.png" alt="Black and white photographs of tree roots over rocks, goats on a cliff, and a concrete building with square windows.">
+      </div>
+    </section>
+
+    <section class="contact-wrap wrap" id="contact">
+      <div class="contact-band">
+        <p class="ref">04 / Contact</p>
+        <div class="contact-top">
+          <div>
+            <h2 class="section-title">Let's get in touch.</h2>
+            <p>Have a project in mind? I'd love to hear from you.</p>
+          </div>
+          <a class="btn" href="mailto:hasti.akbarideilami@gmail.com" target="_blank" rel="noopener noreferrer">Email me <svg width="16" height="16" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
+        </div>
+        <div class="contact-meta">
+          <p>© 2022 Hasti Akbarideilami</p>
+          <div class="contact-links">
+            <a href="https://www.linkedin.com/in/hasti-akbarideilami/" target="_blank" rel="noopener noreferrer">LinkedIn <svg width="16" height="16" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
+            <a href="https://github.com/hasti-akd" target="_blank" rel="noopener noreferrer">GitHub <svg width="16" height="16" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const links = document.querySelectorAll(".nav-links a");
+    const sections = ["work", "about", "photography"].map((id) => document.getElementById(id));
+    const byId = Object.fromEntries([...links].map((link) => [link.getAttribute("href").slice(1), link]));
+
+    function mark(id) {
+      links.forEach((link) => link.removeAttribute("aria-current"));
+      if (id && byId[id]) byId[id].setAttribute("aria-current", "page");
+    }
+
+    if ("IntersectionObserver" in window) {
+      const seen = new Map();
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => seen.set(entry.target.id, entry.isIntersecting));
+        const current = sections.find((section) => seen.get(section.id));
+        mark(current ? current.id : "");
+      }, { rootMargin: "-30% 0px -55% 0px", threshold: 0 });
+      sections.forEach((section) => observer.observe(section));
+    }
+  </script>
 </body>
 </html>

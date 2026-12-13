@@ -1,0 +1,86 @@
+.facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, max-content));
+  gap: 28px 48px;
+  margin: 32px 0 0;
+  padding: 0;
+}
+
+.facts dt {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 16px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-vermilion);
+  margin-bottom: 6px;
+}
+
+.facts dd {
+  margin: 0;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.facts a {
+  color: inherit;
+}
+
+.prose {
+  max-width: 68ch;
+  margin-top: 28px;
+}
+
+.prose p + p {
+  margin-top: 16px;
+}
+
+.prose h3 {
+  margin: 28px 0 12px;
+  font-size: 28px;
+  line-height: 35px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.figure {
+  margin: 0;
+  background: var(--color-warm-paper);
+  border-radius: var(--radius-surface);
+  padding: 16px;
+  box-shadow: inset 0 0 0 1px var(--rule);
+}
+
+.figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--radius-media);
+}
+
+.figure figcaption {
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.split .copy h3:not(:first-child) {
+  margin-top: 28px;
+}
+
+.split .btn,
+.section > .btn,
+.prose .btn {
+  margin-top: 20px;
+}
+
+@media (max-width: 799px) {
+  .facts {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .figure {
+    padding: 12px;
+  }
+}

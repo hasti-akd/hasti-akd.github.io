@@ -1,311 +1,155 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link rel="icon" type="image/png" sizes="32x32" href="image/favicon.png">
-        <title>Hasti Akbarideilami - Portfolio</title>
-        
-        <style>
-            @import url('https://fonts.googleapis.com/css2?family=Nova+Cut&display=swap');
-            @import url('https://fonts.cdnfonts.com/css/georgia');
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wordle — Hasti Akbarideilami</title>
+  <meta name="description" content="A responsive Wordle for the browser. A case study in interface and front-end development.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;700&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="case.css">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="arrow-up-right" viewBox="0 0 16 16">
+      <path d="M4.5 11.5 11.5 4.5M11.5 4.5H6.5M11.5 4.5V9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
 
+  <a class="skip" href="#main">Skip to content</a>
 
-            /* Global Styles */
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html">
+        <span>Hasti Akbarideilami</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html#work">Work</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#photography">Photography</a>
+      </nav>
+      <a class="btn btn-secondary nav-contact" href="index.html#contact">Contact <svg width="16" height="16" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
+    </div>
+  </header>
 
-            *{
-		        margin: 0;
-		        padding: 0;
-			}
+  <main id="main">
+    <div class="wrap">
+      <section class="hero" id="top">
+        <p class="ref"><a href="index.html#work">Selected work</a> / Project 04</p>
+        <p class="ref">00 / Case study</p>
+        <h1>A word game, in the browser.</h1>
+        <p class="lede">A responsive Wordle I designed and built for the web, from the guess grid to the screens that end a game.</p>
+        <dl class="facts">
+          <div>
+            <dt>Role</dt>
+            <dd>UX, UI, Programming</dd>
+          </div>
+          <div>
+            <dt>Time</dt>
+            <dd>3 weeks</dd>
+          </div>
+          <div>
+            <dt>Site</dt>
+            <dd><a href="https://hasti-akd.github.io/Wordle/" target="_blank" rel="noopener noreferrer">View live site</a></dd>
+          </div>
+        </dl>
 
-            html {
-                scroll-behavior: smooth;
-            }
+        <div class="banner">
+          <div>
+            <p class="ref">Wordle / Web game</p>
+            <p class="accent">Six tries. Five letters.</p>
+            <p>A class project for putting JavaScript and responsive layout into practice, with the rules of the puzzle kept intact.</p>
+          </div>
+        </div>
 
-            /* Header styles */
+        <ol class="chapters">
+          <li>
+            <a href="#overview">
+              <p class="ref">01 / Chapter</p>
+              <p class="chapter-title">Overview</p>
+              <p>A puzzle, rebuilt as a single web page.</p>
+            </a>
+          </li>
+          <li>
+            <a href="#foundation">
+              <p class="ref">02 / Chapter</p>
+              <p class="chapter-title">Foundation</p>
+              <p>HTML for the page, CSS for the board.</p>
+            </a>
+          </li>
+          <li>
+            <a href="#interaction">
+              <p class="ref">03 / Chapter</p>
+              <p class="chapter-title">Interaction</p>
+              <p>Guesses, validation, and the end of a game.</p>
+            </a>
+          </li>
+          <li>
+            <a href="#interface">
+              <p class="ref">04 / Chapter</p>
+              <p class="chapter-title">Interface</p>
+              <p>How to play, a loss, and a win.</p>
+            </a>
+          </li>
+        </ol>
+      </section>
 
-            header {
-            width: 100%;
-            }
+      <section class="section" id="overview">
+        <p class="ref">01 / Case study</p>
+        <h2 class="section-title">Overview</h2>
+        <p class="section-intro">Guess the word. Learn from the letters.</p>
+        <div class="prose">
+          <p>Wordle asks a player to guess a word from how common its letters are, and from where those letters sit. I designed and developed a web version as a class project, to show the work in practice rather than only in theory.</p>
+          <p>JavaScript runs the game. Bootstrap keeps the layout responsive. The project was a way to use both, on a puzzle people already know how to play.</p>
+        </div>
+      </section>
 
-            nav {
-            height: 176px;
-            display: flex;
-            margin: auto;
-            }
+      <section class="section" id="foundation">
+        <p class="ref">02 / Case study</p>
+        <h2 class="section-title">Foundation</h2>
+        <p class="section-intro">One page, with a board that can be styled.</p>
+        <div class="prose">
+          <p>I prototyped with HTML and CSS first. HTML structures the single-page app: the grid, the keyboard, and the places a result can appear. CSS gives the board its type, color, and spacing.</p>
+          <p>That base had to be solid before the game could react to a guess.</p>
+        </div>
+      </section>
 
-            .right {
-            font-family: 'Nova Cut', cursive;
-            font-size: 2.8rem;
-            padding-top: 3.7rem;
-            padding-left: 11rem;
-            }
+      <section class="section" id="interaction">
+        <p class="ref">03 / Case study</p>
+        <h2 class="section-title">Interaction</h2>
+        <p class="section-intro">Five functions carry a round from the first letter to the result.</p>
+        <div class="prose">
+          <p>JavaScript added the play. Arrays store and update the game. Modals show the result, so a win or a loss has a clear end. The DOM redraws the board as someone types, and invalid input is turned away.</p>
+          <p>Bootstrap then carried the same layout across screen sizes, so the grid and the keyboard stay usable on a phone and on a desk.</p>
+          <a class="btn btn-primary" href="https://hasti-akd.github.io/Wordle/" target="_blank" rel="noopener noreferrer">View site <svg width="16" height="16" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
+        </div>
+      </section>
 
-            .left {
-            padding-top: 3.8rem;
-            height: 1.3rem;
-            position: relative;
-            }
+      <section class="section" id="interface">
+        <p class="ref">04 / Case study</p>
+        <h2 class="section-title">Interface</h2>
+        <p class="section-intro">The rules, the board, and the two ways a game ends.</p>
+        <div class="split">
+          <div class="copy">
+            <h3>States</h3>
+            <p>The interface covers how to play, a game in progress, a finished guess, a loss that reveals the word, and a win. Green, yellow, and grey mean the same thing on the tiles and on the keyboard.</p>
+            <p>A player can start again from either result. The how-to-play note stays available, including what an invalid word does and how backspace clears a row.</p>
+          </div>
+          <figure class="figure">
+            <img src="image/wordle3.png" alt="Wordle interface states: instructions, two boards mid-game, a game-over modal, and a congratulations modal.">
+            <figcaption>Instructions, play, a loss, and a win.</figcaption>
+          </figure>
+        </div>
+      </section>
 
-            .left a {
-            padding-left: 2rem;
-            font-family: 'Times New Roman';
-            font-size: 1.125rem;
-            color: #202124;
-            text-decoration: none;
-            }
-
-            .left a:first-child {
-            padding-left: 34rem;
-            }
-
-            .line-1 {
-            position: relative;
-            height: 0.174rem;
-            margin-top: 0.55rem;
-            background: #202124;
-            width: 100%;
-            }
-
-            .line-1::before {
-            content: "";
-            position: absolute;
-            top: 0;
-            height: 100%;
-            width: 100%;
-            transform: skew(-30deg);
-            background: #202124;
-            }
-
-            /* main styles */
-
-            main{
-                width: 100%;
-                margin: auto;
-                font-family: 'Times New Roman';
-            }
-           
-            .container1{
-                height: 208px;
-                background-color: #A7B3AB;
-                margin-left: 175px;
-                width: 1100px;
-            }
-
-            .container1 p{
-                text-align: center;
-                font-size: 32px;
-                padding-top: 86px;
-            }
-
-            .container2{
-                height: 535px;
-                margin-top: 15px;
-                background-color:#A7B3AB33;
-                margin-left: 175px;
-                width: 1100px;
-            }
-
-            p{
-                font-size: 22px;
-                padding-top: 14px;
-                padding-left: 14px;
-                line-height: 36px;
-            }
-
-            .container2 span{
-                font-size: 20px;
-                padding-left: 80px;
-            }
-            
-            .line-2{
-                height: 2px;
-                margin-top: 8px;
-                background: #202124;
-                width: 40px;
-                margin-left: 14px;
-            }
-
-            .container3{
-                margin-top: 15px;
-                background-color: #ffff;
-                margin-left: 175px;
-                width: 1100px;
-            }
-
-            .container3 a{ 
-                margin-left: 520px;         
-                font-size: 18px;
-                border: 1px solid #202124;
-                cursor: pointer;
-                padding: 16px 33px;
-                text-decoration: none;
-                color: inherit;
-            }
-
-            .top a{
-                float: right;
-                margin-right: 175px;
-                color:#5A5959;
-                font-size: 14px;
-                font-weight: 400;
-                line-height: 19px;
-                padding-bottom: 28px;
-                text-decoration: underline;
-                text-underline-offset: 6px;
-                cursor: pointer;
-            }
-
-            /* footer styles */
-
-            footer{
-                width: 100%;
-                height: 176px;
-                margin: auto;
-                text-align: center;
-            }
-
-            footer p{
-                padding-top: 30px;
-                font-family: 'Times New Roman';
-                font-size: 16px;
-                clear: right; 
-            }
-            
-            footer img{
-                padding-top: 25px;
-                padding-left: 5px;
-            }
-
-            /* Responsive Design */
-                        
-            @media screen and (max-width: 1200px) {
-
-            .left a {
-            padding-left: 2.25rem;
-            }
-
-            .left a:first-child {
-            padding-left: 18.7rem;
-            }
-
-            }
-
-            @media screen and (max-width: 1000px) {
-
-            .left a {
-            padding-left: 1.6rem;
-            }
-
-            .left a:first-child {
-            padding-left: 8.7rem;
-            }
-
-            }
-
-            @media screen and (max-width: 768px) {
-            nav {
-                flex-direction: row;
-                height: auto;
-                align-items: center;
-            }
-
-            .right {
-                padding-top: 4rem;
-                padding-left: 2.1rem;
-                font-size: 1.8rem;
-                text-align: center;
-            }
-
-            .left {
-                padding-top: 1.8rem;
-                height: auto;
-                position: static;
-                display: flex;
-                align-items: center;
-                justify-content: center;
-                flex-wrap: wrap;
-                margin-top: 0.62rem;
-            }
-
-            .left a{
-                font-size: 1rem;
-                padding-left: 1.12rem;
-            }
-
-            .left a:first-child {
-                padding-left: 2.25rem;
-            }
-
-            .line-1 {
-                margin-top: 0.625rem;
-                height: 0.12rem;
-            }
-
-            .line-1::before {
-                width: 100%;
-                left: 0;
-                transform: skew(-30deg, 0deg);
-                height: 0.1rem;
-            } 
-
-            }   
-            
-    </style>
-    </head>
-    <body>
-        <header id="section-1">
-            <nav>
-                <div class="right">H</div>
-                <div class="left">
-                    <a href="./">Home</a>
-                    <a href="./portfolio">Portfolio</a>
-                    <a href="./about">About</a>
-                    <a href="./photography">Photography</a>
-                    <a href="./contact">Contact</a>
-                    <div class="line-1"></div>
-                </div>
-            </nav>
-        </header>
-        <main>
-            <div class="container1">
-                <p>Wordle</p>
-            </div>
-            <div class="container2">
-                <p style="font-size: 24px;">Project Overview</p>
-                <div class="line-2"></div>
-                <p>Wordle is a word puzzle game that challenges players to guess words based on the frequency of their letters.</p>
-                <br><p>I designed and developed a web-based version of Wordle as part of a class project. My goal was to demonstrate my proficiency in web development and put my theoretical understanding into practice.
-                    I utilized JavaScript and Bootstrap techniques to create a responsive design, providing me hands-on experience applying these technologies.<br>
-                    <br>The project offered a valuable opportunity to reinforce my knowledge of JavaScript and responsive design through practical application.
-                    </p>         
-                <p style="margin-top: 25px;">Role <span>UX, UI, Programming</span></p> 
-                <p>Time<span>3 weeks</span></p>
-            </div>
-            <div class="container3">
-                <p style="font-size: 24px; padding-left: 14px;">Design Process</p>
-                <div class="line-2"></div>
-                <p style="font-size: 24px;">Develop</p>
-                <p>As a web developer, I began my journey by prototyping my project with HTML and CSS, which provided a strong foundation for my work. HTML allowed me to structure the content of my single-page application, while CSS enabled me to add visually appealing styles and elements.</p>
-                <p>Once I had established a solid foundation, I enhanced my project's functionality with JavaScript. This cutting-edge technology allowed me to add dynamic and interactive features to my application.
-                <br>I implemented five main functions, including efficient storing and manipulating game data using arrays. I also incorporated modals to display game results and improve gameplay flow. Dynamic updates and user input validation were achieved through the creation and manipulation of the DOM.
-                </p>
-                <p>To further improve the design and responsiveness of my application, I utilized the Bootstrap CSS framework, which enabled me to create a seamless user experience across multiple devices.</p>               
-                <p style="margin-bottom: 20px;">By combining HTML, CSS, JavaScript, and Bootstrap, I brought my vision to life and built an application that looked great and functioned smoothly and efficiently.</p>
-                <br><a href="https://hasti-akd.github.io/Wordle/">VIEW SITE</a>
-                <br>
-                <img style="margin-top: 60px; width: 1090px;" src="image/wordle3.png">
-            </div><br>
-            <div class="top">
-                <a href="#section-1">Back To Top</a>
-            </div>
-        </main>
-        <footer>
-            <p>Let get in touch!</p>
-            <a href="mailto:hasti.akbarideilami@gmail.com"><img src="image/email.png"></a>
-            <a href="https://github.com/hasti-akd"><img src="image/github.svg"></a>
-            <a href="https://www.linkedin.com/in/hasti-akbarideilami/"><img width=27px; hiegh=27px; src="image/linkedin.svg"></a>
-            <p>Copyright © 2022 Hasti Akbarideilami.</p>
-        </footer>
-    </body>
+      <footer class="site-footer">
+        <p>Wordle. <a href="index.html#work">Back to selected work</a>.</p>
+        <p><a href="archive/wordle.html">2022 archive</a></p>
+      </footer>
+    </div>
+  </main>
+</body>
 </html>
