@@ -37,125 +37,92 @@
 
   <main id="main">
     <div class="wrap">
-      <section class="hero" id="top">
-        <p class="ref"><a href="index.html#work">Selected work</a> / Project 03</p>
-        <p class="ref">00 / Case study</p>
-        <h1>Weather, clearly.</h1>
-        <p class="lede">Weder is a mobile weather app for current conditions, hourly forecasts, and the alerts people need before the day changes.</p>
-        <dl class="facts">
-          <div>
-            <dt>Role</dt>
-            <dd>Research, UX, UI</dd>
-          </div>
-          <div>
-            <dt>Time</dt>
-            <dd>4 weeks</dd>
-          </div>
-          <div>
-            <dt>Prototype</dt>
-            <dd><a href="https://www.figma.com/proto/ekYsv6Kq3LCKGP9RaSE6Mv/Weder?page-id=1075%3A1490&amp;node-id=1076%3A2996&amp;viewport=1816%2C1857%2C0.14&amp;scaling=scale-down&amp;starting-point-node-id=1076%3A2996" target="_blank" rel="noopener noreferrer">View prototype</a></dd>
-          </div>
-        </dl>
-
-        <div class="banner">
-          <div>
-            <p class="ref">Weder / Product design</p>
-            <p class="accent">Ready before the weather turns.</p>
-            <p>A quiet interface for the forecast, the next few hours, and the details that change a plan: humidity, air quality, and alerts.</p>
-          </div>
+      <section class="hero hero-split hero-phone" id="top">
+        <div class="hero-copy">
+          <p class="ref"><a href="index.html#work">Selected work</a> / Project 03</p>
+          <p class="ref">00 / Case study</p>
+          <h1>Weather, clearly.</h1>
+          <dl class="facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Research, UX, UI</dd>
+            </div>
+            <div>
+              <dt>Time</dt>
+              <dd>4 weeks</dd>
+            </div>
+            <div>
+              <dt>Prototype</dt>
+              <dd><a class="plain" href="https://www.figma.com/proto/ekYsv6Kq3LCKGP9RaSE6Mv/Weder?page-id=1075%3A1490&amp;node-id=1076%3A2996&amp;viewport=1816%2C1857%2C0.14&amp;scaling=scale-down&amp;starting-point-node-id=1076%3A2996" target="_blank" rel="noopener noreferrer">View mobile app prototype</a></dd>
+            </div>
+          </dl>
         </div>
-
-        <ol class="chapters">
-          <li>
-            <a href="#overview">
-              <p class="ref">01 / Chapter</p>
-              <p class="chapter-title">Overview</p>
-              <p>A mobile forecast people can read at a glance.</p>
-            </a>
-          </li>
-          <li>
-            <a href="#research">
-              <p class="ref">02 / Chapter</p>
-              <p class="chapter-title">Research</p>
-              <p>What a forecast has to do for three different days.</p>
-            </a>
-          </li>
-          <li>
-            <a href="#structure">
-              <p class="ref">03 / Chapter</p>
-              <p class="chapter-title">Structure</p>
-              <p>Home, alerts, and the menu behind them.</p>
-            </a>
-          </li>
-          <li>
-            <a href="#interface">
-              <p class="ref">04 / Chapter</p>
-              <p class="chapter-title">Interface</p>
-              <p>From low-fidelity frames to the phone screens.</p>
-            </a>
-          </li>
-        </ol>
+        <img class="hero-visual" src="image/weder-hero.png" alt="A phone showing the Weder home screen: 10 degrees, clear, and the hourly forecast from 3 p.m. to 6 p.m.">
       </section>
 
-      <section class="section" id="overview">
+      <section class="section wide" id="overview">
         <p class="ref">01 / Case study</p>
         <h2 class="section-title">Overview</h2>
         <p class="section-intro">The forecast, the next hour, and a warning when it matters.</p>
         <div class="prose">
-          <p>Weder is a weather interface for the phone. It gives real-time updates and alerts, and it keeps hourly forecasts, current conditions, and upcoming conditions in one place.</p>
-          <p>People can also check humidity, allergy levels, and air quality. The idea was a minimal app that still covers a wide range of needs, and stays easy to use.</p>
+          <p>Checking the weather is usually a small moment in the day: before leaving the house, planning work, or going for a run. What matters is knowing the conditions right now, how they might change over the next few hours, and when something needs attention.</p>
+          <p>I wanted a mobile app that could hold those things in one place and still stay simple. Weder brings together current conditions, hourly forecasts, and alerts, along with humidity, allergy levels, and air quality, so different routines can share one app without a crowded screen.</p>
         </div>
       </section>
 
-      <section class="section" id="research">
+      <section class="section wide" id="research">
         <p class="ref">02 / Case study</p>
         <h2 class="section-title">Research</h2>
-        <p class="section-intro">Essential features, then the people who need them.</p>
-        <div class="split">
-          <div class="copy">
-            <h3>Personas</h3>
-            <p>I started with primary and secondary research into what a weather app has to include. Personas then made the needs specific, so the design could follow real days rather than a generic forecast.</p>
-            <p>Sara, 55, wants a simple check in the morning and a warning when rain or a shift is coming. John, 40, builds houses and needs hourly detail, plus a longer view, so he can schedule work. Emily, 24, runs outside and wants air quality, UV, and the conditions that change a workout.</p>
-          </div>
-          <figure class="figure">
-            <img src="image/persona.png" alt="Three Weder personas: Sara, 55; John, 40; and Emily, 24, each with a short need and a quote.">
-            <figcaption>Sara, John, and Emily, and what each of them needs from a forecast.</figcaption>
-          </figure>
+        <p class="section-intro">Understanding the people and the forecasts they need.</p>
+        <div class="prose">
+          <p>I began by exploring the features and information people expect from a weather app. I wanted to understand how different needs and daily routines could influence the way people check and use a forecast.</p>
+          <p>I developed three personas to represent different scenarios. Sara, 55, checks the weather each morning and values timely warnings about changing conditions. John, 40, works in construction and needs the next hours, plus a longer view, so he can plan around the weather. Emily, 24, enjoys running outdoors and looks for information such as air quality and UV levels before heading out.</p>
+          <p>These scenarios helped me identify different priorities and consider how one app could support them without overwhelming the experience.</p>
         </div>
+        <figure class="figure after-copy is-centered">
+          <img src="image/persona.png" alt="Three Weder personas: Sara, 55; John, 40; and Emily, 24, each with a short need and a quote.">
+          <figcaption>Sara, John, and Emily, and what each of them needs from a forecast.</figcaption>
+        </figure>
       </section>
 
-      <section class="section" id="structure">
+      <section class="section wide" id="structure">
         <p class="ref">03 / Case study</p>
         <h2 class="section-title">Structure</h2>
-        <p class="section-intro">A small map, so the phone stays easy to move through.</p>
-        <div class="split">
-          <div class="copy">
-            <h3>Sitemap</h3>
-            <p>After the research named the features that mattered, I drew a sitemap for navigation and structure. It was a way to see the flow before any screen was polished.</p>
-            <p>Home holds current info, hourly info, and detail observations such as wind, humidity, sunrise, and sunset. Alert sits beside it. Menu holds outdoor conditions, including health and activities, and a calendar of daily and monthly conditions.</p>
-          </div>
-          <figure class="figure">
-            <img src="image/sitemap2.png" alt="Weder sitemap. Home branches to current info, hourly info, and detail observations. Alert and Menu sit beside Home.">
-            <figcaption>Home, Alert, and Menu.</figcaption>
-          </figure>
+        <p class="section-intro">Organizing the forecast around different routines.</p>
+        <div class="prose">
+          <p>Once those needs were clear, I turned to the structure of the app. Someone might open it for a quick check, for the hours ahead, or for a warning. I wanted each of those paths to be easy to find.</p>
+          <p>The home screen brings together current conditions, hourly forecasts, and essential weather details such as wind, humidity, sunrise, and sunset. Alerts provide a dedicated space for important weather changes. The menu gives access to additional information, including health and outdoor activity indexes, as well as daily and monthly forecasts.</p>
+          <p>The sitemap helped define the relationship between these features and provided a clear foundation for the screen layouts.</p>
         </div>
+        <figure class="figure after-copy is-centered">
+          <img src="image/sitemap2.png" alt="Weder sitemap. Home branches to current info, hourly info, and detail observations. Alert and Menu sit beside Home.">
+          <figcaption>Home, Alert, and Menu.</figcaption>
+        </figure>
       </section>
 
-      <section class="section" id="interface">
+      <section class="section wide" id="interface">
         <p class="ref">04 / Case study</p>
         <h2 class="section-title">Interface</h2>
-        <p class="section-intro">Content placed where the research said it belonged.</p>
-        <div class="split">
-          <div class="copy">
-            <h3>Screens</h3>
-            <p>I used the research to decide how content sits in the app, in line with the project goals and the three personas. Low-fidelity wireframes came first. High-fidelity screens followed.</p>
-            <p>The result is a set of phone views for the current condition, hourly detail, air quality and outdoor indexes, notifications, and a daily and monthly calendar.</p>
-            <a class="btn btn-primary" href="https://www.figma.com/proto/ekYsv6Kq3LCKGP9RaSE6Mv/Weder?page-id=1075%3A1490&amp;node-id=1076%3A2996&amp;viewport=1816%2C1857%2C0.14&amp;scaling=scale-down&amp;starting-point-node-id=1076%3A2996" target="_blank" rel="noopener noreferrer">View prototype <svg width="16" height="16" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
-          </div>
-          <figure class="figure">
-            <img src="image/weder3.png" alt="A board of Weder screens: current temperature, air quality, hourly forecast, notifications, and a monthly calendar.">
-            <figcaption>High-fidelity screens for the forecast, indexes, alerts, and calendar.</figcaption>
-          </figure>
+        <p class="section-intro">From wireframes to the final screens.</p>
+        <div class="prose">
+          <p>I started with low-fidelity wireframes to explore the layout and information hierarchy before moving into high-fidelity designs. My main priority was making current conditions immediately visible while keeping additional information accessible without competing for attention.</p>
+          <p>The home screen leads with the temperature and the next few hours. The hourly view opens each hour into more detail. Outdoor indexes cover air quality and the conditions that affect a run. Alerts name a change and how long it lasts. The daily and monthly views compare the days ahead. Each screen builds on the same visual language while serving a distinct purpose.</p>
+          <a class="btn btn-primary" href="https://www.figma.com/proto/ekYsv6Kq3LCKGP9RaSE6Mv/Weder?page-id=1075%3A1490&amp;node-id=1076%3A2996&amp;viewport=1816%2C1857%2C0.14&amp;scaling=scale-down&amp;starting-point-node-id=1076%3A2996" target="_blank" rel="noopener noreferrer">View prototype <svg width="16" height="16" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
+        </div>
+        <figure class="figure after-copy">
+          <img src="image/weder3.png" alt="A board of Weder screens: current temperature, air quality, hourly forecast, notifications, and a monthly calendar.">
+          <figcaption>High-fidelity screens for the forecast, indexes, alerts, and calendar.</figcaption>
+        </figure>
+      </section>
+
+      <section class="section wide" id="reflection">
+        <p class="ref">05 / Case study</p>
+        <h2 class="section-title">Reflection</h2>
+        <p class="section-intro">What I learned along the way.</p>
+        <div class="prose">
+          <p>This project reinforced the importance of understanding user needs before making design decisions. Even something as familiar as checking the weather can involve different expectations depending on the situation. Starting with those needs helped me establish a clearer direction for the experience.</p>
+          <p>It also taught me how important information hierarchy is in a mobile app. With limited screen space, deciding what deserves attention first is just as important as deciding what to include. A useful interface isn't necessarily one that shows the most information, but one that makes the right information easy to find.</p>
+          <p>The process also made me more aware of the balance between simplicity and functionality. A minimal interface can still become overwhelming if too much information competes for attention. Next time, I would explore and test the information hierarchy earlier in the process to make sure the experience remains clear and intuitive.</p>
         </div>
       </section>
 

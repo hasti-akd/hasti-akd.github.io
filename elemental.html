@@ -37,118 +37,87 @@
 
   <main id="main">
     <div class="wrap">
-      <section class="hero" id="top">
-        <p class="ref"><a href="index.html#work">Selected work</a> / Project 05</p>
-        <p class="ref">00 / Case study</p>
-        <h1>Room for a whole magazine.</h1>
-        <p class="lede">A redesign of Elemental, the University of Toronto mental health magazine, from one long page into a site that can hold issues, search, and an archive.</p>
-        <dl class="facts">
-          <div>
-            <dt>Role</dt>
-            <dd>Research, UX, UI</dd>
-          </div>
-          <div>
-            <dt>Time</dt>
-            <dd>6 weeks</dd>
-          </div>
-          <div>
-            <dt>Prototype</dt>
-            <dd><a href="https://www.figma.com/file/p1deDKCUTGIgAsiJCMwV9a/Elemental-Magazine?node-id=0%3A1&amp;t=yUSWy0AONepOVnTJ-0" target="_blank" rel="noopener noreferrer">View prototype</a></dd>
-          </div>
-        </dl>
-
-        <div class="banner">
-          <div>
-            <p class="ref">Elemental / Web design</p>
-            <p class="accent">Find the issue, then the article.</p>
-            <p>The original site jumped between sections on a single page. That works for a short story. It gets in the way of a magazine.</p>
-          </div>
+      <section class="hero hero-split" id="top">
+        <div class="hero-copy">
+          <p class="ref"><a href="index.html#work">Selected work</a> / Project 05</p>
+          <p class="ref">00 / Case study</p>
+          <h1>Room for a whole magazine.</h1>
+          <dl class="facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Research, UX, UI</dd>
+            </div>
+            <div>
+              <dt>Time</dt>
+              <dd>6 weeks</dd>
+            </div>
+            <div>
+              <dt>Prototype</dt>
+              <dd><a class="plain" href="https://www.figma.com/file/p1deDKCUTGIgAsiJCMwV9a/Elemental-Magazine?node-id=0%3A1&amp;t=yUSWy0AONepOVnTJ-0" target="_blank" rel="noopener noreferrer">View prototype</a></dd>
+            </div>
+          </dl>
         </div>
-
-        <ol class="chapters">
-          <li>
-            <a href="#overview">
-              <p class="ref">01 / Chapter</p>
-              <p class="chapter-title">Overview</p>
-              <p>Why one page was not enough.</p>
-            </a>
-          </li>
-          <li>
-            <a href="#research">
-              <p class="ref">02 / Chapter</p>
-              <p class="chapter-title">Research</p>
-              <p>Pain points on the existing magazine site.</p>
-            </a>
-          </li>
-          <li>
-            <a href="#structure">
-              <p class="ref">03 / Chapter</p>
-              <p class="chapter-title">Structure</p>
-              <p>Issues, articles, search, and an archive.</p>
-            </a>
-          </li>
-          <li>
-            <a href="#interface">
-              <p class="ref">04 / Chapter</p>
-              <p class="chapter-title">Interface</p>
-              <p>Pages for desktop, tablet, and mobile.</p>
-            </a>
-          </li>
-        </ol>
+        <img class="hero-visual" src="image/elemental-hero.png" alt="A laptop showing the Elemental homepage, with Issue 9 beside a list of selected articles.">
       </section>
 
-      <section class="section" id="overview">
+      <section class="section wide" id="overview">
         <p class="ref">01 / Case study</p>
         <h2 class="section-title">Overview</h2>
         <p class="section-intro">A university magazine that had outgrown a single page.</p>
         <div class="prose">
-          <p>Elemental is the official mental health magazine at the University of Toronto. The site I started from was one page, with links that jumped to each section. That is a fast way to reach a short block of content. It also keeps the structure simple, and it struggles once the content is an issue, an archive, and a set of articles.</p>
-          <p>I redesigned it as a multi-page site for desktop, tablet, and mobile, so people can find what they need and the magazine can hold more.</p>
+          <p>Elemental is the official mental health magazine at the University of Toronto. The original website was built as a single page, with links that jumped to different sections. This worked for shorter content, but became limiting as the magazine grew to include issues, articles, and an archive.</p>
+          <p>I redesigned it as a multi-page website for desktop, tablet, and mobile, creating a clearer way to explore the magazine and giving its content room to grow.</p>
         </div>
       </section>
 
-      <section class="section" id="research">
+      <section class="section wide" id="research">
         <p class="ref">02 / Case study</p>
         <h2 class="section-title">Research</h2>
         <p class="section-intro">Read the current site before drawing the next one.</p>
         <div class="prose">
-          <p>I went through the existing website for pain points. The review turned up six areas to improve, and I looked for a response to each.</p>
-          <p>Among them: there was no search, no way to sort or filter, and no way to preview a table of contents before downloading an issue. Those gaps made a magazine harder to browse than it needed to be.</p>
+          <p>I reviewed the existing website to understand where its structure and navigation were falling short. The review identified six areas for improvement, which helped establish the direction for the redesign.</p>
+          <p>Some of the gaps were practical. There was no search functionality, no way to sort or filter content, and no option to preview an issue's table of contents before opening it on Issuu. These limitations made it harder for readers to browse the magazine and find relevant content.</p>
         </div>
       </section>
 
-      <section class="section" id="structure">
+      <section class="section wide" id="structure">
         <p class="ref">03 / Case study</p>
         <h2 class="section-title">Structure</h2>
         <p class="section-intro">Give each kind of content a place.</p>
-        <div class="split">
-          <div class="copy">
-            <h3>Sitemap</h3>
-            <p>I organized the information around usefulness, usability, and how friendly it is to someone looking for a piece. A sitemap then showed the layout before the interface.</p>
-            <p>Home leads to about, the current issue, featured articles, the archive, and contact. Search has its own results. Social links sit beside it. Full issues and selected articles open on Issuu.</p>
-          </div>
-          <figure class="figure">
-            <img src="image/sitemap3.jpg" alt="Elemental sitemap. Home branches to About, Current Issue, Featured Articles, Archive, and Contact. Search and social links sit beside Home.">
-            <figcaption>Home, search, and the paths into an issue or an article.</figcaption>
-          </figure>
+        <div class="prose">
+          <p>I organized the website around the main things visitors might want to do: explore the magazine, read the current issue, find an article, browse past issues, or get in touch. Each section was given a clear place within the navigation.</p>
+          <p>Home leads to About, the current issue, featured articles, the archive, and contact. The homepage introduces the magazine and highlights the current issue, featured articles, and archive. Search has its own results page, while social links provide another way to stay connected. Full issues and selected articles link to Issuu for reading.</p>
+          <p>The sitemap established these paths before I moved into visual design.</p>
         </div>
+        <figure class="figure after-copy is-centered">
+          <img src="image/sitemap3.jpg" alt="Elemental sitemap. Home branches to About, Current Issue, Featured Articles, Archive, and Contact. Search and social links sit beside Home.">
+          <figcaption>Home, search, and the paths into an issue or an article.</figcaption>
+        </figure>
       </section>
 
-      <section class="section" id="interface">
+      <section class="section wide" id="interface">
         <p class="ref">04 / Case study</p>
         <h2 class="section-title">Interface</h2>
-        <p class="section-intro">Wireframes first, then the pages people browse.</p>
-        <div class="split">
-          <div class="copy">
-            <h3>Screens</h3>
-            <p>I used the research to structure the content, then drew low-fidelity wireframes. The interface and high-fidelity screens came after that.</p>
-            <p>The redesign includes an issue page, sort and filter, search results, an archive of past issues, a contact form, and a phone layout with the same jobs.</p>
-            <a class="btn btn-primary" href="https://www.figma.com/file/p1deDKCUTGIgAsiJCMwV9a/Elemental-Magazine?node-id=0%3A1&amp;t=yUSWy0AONepOVnTJ-0" target="_blank" rel="noopener noreferrer">View prototype <svg width="16" height="16" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
-          </div>
-          <figure class="figure">
-            <img src="image/elemental3.png" alt="Elemental screens for an issue, filtering, search results, past issues, contact, and a narrow phone layout.">
-            <figcaption>Issue, filter, search, archive, contact, and mobile.</figcaption>
-          </figure>
+        <p class="section-intro">From wireframes to a more accessible magazine experience.</p>
+        <div class="prose">
+          <p>I used the findings from the website review to establish the content structure and explore layouts through low-fidelity wireframes. Once the page hierarchy and navigation were clear, I moved into the visual design and high-fidelity screens.</p>
+          <p>The redesign includes a dedicated issue page with a table-of-contents preview, sorting and filtering options, search results, an archive of past issues, and a contact form. I also adapted the layouts for mobile and tablet, keeping the main content and navigation accessible across screen sizes.</p>
+          <a class="btn btn-primary" href="https://www.figma.com/file/p1deDKCUTGIgAsiJCMwV9a/Elemental-Magazine?node-id=0%3A1&amp;t=yUSWy0AONepOVnTJ-0" target="_blank" rel="noopener noreferrer">View prototype <svg width="16" height="16" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
+        </div>
+        <figure class="figure after-copy">
+          <img src="image/elemental3.png" alt="Elemental screens for an issue, filtering, search results, past issues, contact, and a narrow phone layout.">
+          <figcaption>Issue, filter, search, archive, contact, and mobile.</figcaption>
+        </figure>
+      </section>
+
+      <section class="section wide" id="reflection">
+        <p class="ref">05 / Case study</p>
+        <h2 class="section-title">Reflection</h2>
+        <p class="section-intro">What I learned along the way.</p>
+        <div class="prose">
+          <p>This project showed me the limitations of a single-page structure as content grows. Jump links can work well when sections are short, but a magazine with multiple issues, articles, and resources needs clearer destinations. Giving different types of content their own space made the experience easier to navigate and maintain.</p>
+          <p>It also reinforced how much discoverability shapes the reading experience. Features like search, filtering, and a preview of an issue's contents might seem small, but they can make a meaningful difference in how easily readers find something relevant.</p>
+          <p>The project also made me more aware of how navigation and content hierarchy need to adapt across screen sizes. A structure that feels open on desktop can become crowded on mobile. Next time, I would test smaller-screen layouts earlier, while the information architecture is still flexible, to make sure those paths remain clear.</p>
         </div>
       </section>
 

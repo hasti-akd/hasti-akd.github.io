@@ -37,111 +37,83 @@
 
   <main id="main">
     <div class="wrap">
-      <section class="hero" id="top">
-        <p class="ref"><a href="index.html#work">Selected work</a> / Project 04</p>
-        <p class="ref">00 / Case study</p>
-        <h1>A word game, in the browser.</h1>
-        <p class="lede">A responsive Wordle I designed and built for the web, from the guess grid to the screens that end a game.</p>
-        <dl class="facts">
-          <div>
-            <dt>Role</dt>
-            <dd>UX, UI, Programming</dd>
-          </div>
-          <div>
-            <dt>Time</dt>
-            <dd>3 weeks</dd>
-          </div>
-          <div>
-            <dt>Site</dt>
-            <dd><a href="https://hasti-akd.github.io/Wordle/" target="_blank" rel="noopener noreferrer">View live site</a></dd>
-          </div>
-        </dl>
-
-        <div class="banner">
-          <div>
-            <p class="ref">Wordle / Web game</p>
-            <p class="accent">Six tries. Five letters.</p>
-            <p>A class project for putting JavaScript and responsive layout into practice, with the rules of the puzzle kept intact.</p>
-          </div>
+      <section class="hero hero-split" id="top">
+        <div class="hero-copy">
+          <p class="ref"><a href="index.html#work">Selected work</a> / Project 04</p>
+          <p class="ref">00 / Case study</p>
+          <h1>A word game, in the browser.</h1>
+          <dl class="facts">
+            <div>
+              <dt>Role</dt>
+              <dd>UX, UI, Programming</dd>
+            </div>
+            <div>
+              <dt>Time</dt>
+              <dd>3 weeks</dd>
+            </div>
+            <div>
+              <dt>Site</dt>
+              <dd><a class="plain" href="https://hasti-akd.github.io/Wordle/" target="_blank" rel="noopener noreferrer">View live site</a></dd>
+            </div>
+          </dl>
         </div>
-
-        <ol class="chapters">
-          <li>
-            <a href="#overview">
-              <p class="ref">01 / Chapter</p>
-              <p class="chapter-title">Overview</p>
-              <p>A puzzle, rebuilt as a single web page.</p>
-            </a>
-          </li>
-          <li>
-            <a href="#foundation">
-              <p class="ref">02 / Chapter</p>
-              <p class="chapter-title">Foundation</p>
-              <p>HTML for the page, CSS for the board.</p>
-            </a>
-          </li>
-          <li>
-            <a href="#interaction">
-              <p class="ref">03 / Chapter</p>
-              <p class="chapter-title">Interaction</p>
-              <p>Guesses, validation, and the end of a game.</p>
-            </a>
-          </li>
-          <li>
-            <a href="#interface">
-              <p class="ref">04 / Chapter</p>
-              <p class="chapter-title">Interface</p>
-              <p>How to play, a loss, and a win.</p>
-            </a>
-          </li>
-        </ol>
+        <img class="hero-visual" src="image/wordle-hero.png" alt="A laptop showing a Wordle game in progress, with green and yellow tiles on the board and keyboard.">
       </section>
 
-      <section class="section" id="overview">
+      <section class="section wide" id="overview">
         <p class="ref">01 / Case study</p>
         <h2 class="section-title">Overview</h2>
         <p class="section-intro">Guess the word. Learn from the letters.</p>
         <div class="prose">
-          <p>Wordle asks a player to guess a word from how common its letters are, and from where those letters sit. I designed and developed a web version as a class project, to show the work in practice rather than only in theory.</p>
-          <p>JavaScript runs the game. Bootstrap keeps the layout responsive. The project was a way to use both, on a puzzle people already know how to play.</p>
+          <p>Wordle challenges players to guess a hidden five-letter word within a limited number of attempts. After each guess, colour-coded feedback shows which letters are correct and whether they are in the right position.</p>
+          <p>I designed and built a browser-based version of the game as a class project, focusing on recreating the familiar experience while making it work across different screen sizes.</p>
         </div>
       </section>
 
-      <section class="section" id="foundation">
+      <section class="section wide" id="foundation">
         <p class="ref">02 / Case study</p>
         <h2 class="section-title">Foundation</h2>
-        <p class="section-intro">One page, with a board that can be styled.</p>
+        <p class="section-intro">Building the structure before the interaction.</p>
         <div class="prose">
-          <p>I prototyped with HTML and CSS first. HTML structures the single-page app: the grid, the keyboard, and the places a result can appear. CSS gives the board its type, color, and spacing.</p>
-          <p>That base had to be solid before the game could react to a guess.</p>
+          <p>I started with HTML and CSS to establish the game's layout. This included the letter grid, on-screen keyboard, and the different areas needed to display instructions and game results.</p>
+          <p>The HTML provided the structure, while CSS defined the visual presentation, including typography, colours, spacing, and the layout of the board. This created the foundation for the interactive features that followed.</p>
         </div>
       </section>
 
-      <section class="section" id="interaction">
+      <section class="section wide" id="interaction">
         <p class="ref">03 / Case study</p>
         <h2 class="section-title">Interaction</h2>
-        <p class="section-intro">Five functions carry a round from the first letter to the result.</p>
+        <p class="section-intro">Bringing each guess to life with JavaScript.</p>
         <div class="prose">
-          <p>JavaScript added the play. Arrays store and update the game. Modals show the result, so a win or a loss has a clear end. The DOM redraws the board as someone types, and invalid input is turned away.</p>
-          <p>Bootstrap then carried the same layout across screen sizes, so the grid and the keyboard stay usable on a phone and on a desk.</p>
+          <p>JavaScript handles the game's logic and interactions. Arrays keep track of the letters and the current state of each round. As players type, the board updates in real time, while input validation prevents words that are not in the accepted word list.</p>
+          <p>After each submission, the game checks the guess against the target word and updates the colours of the tiles and keyboard. Reaching the correct word or running out of attempts triggers the corresponding result modal.</p>
+          <p>I also adapted the layout for different screen sizes, keeping the board and keyboard accessible on both desktop and mobile.</p>
           <a class="btn btn-primary" href="https://hasti-akd.github.io/Wordle/" target="_blank" rel="noopener noreferrer">View site <svg width="16" height="16" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
         </div>
       </section>
 
-      <section class="section" id="interface">
+      <section class="section wide" id="interface">
         <p class="ref">04 / Case study</p>
         <h2 class="section-title">Interface</h2>
-        <p class="section-intro">The rules, the board, and the two ways a game ends.</p>
-        <div class="split">
-          <div class="copy">
-            <h3>States</h3>
-            <p>The interface covers how to play, a game in progress, a finished guess, a loss that reveals the word, and a win. Green, yellow, and grey mean the same thing on the tiles and on the keyboard.</p>
-            <p>A player can start again from either result. The how-to-play note stays available, including what an invalid word does and how backspace clears a row.</p>
-          </div>
-          <figure class="figure">
-            <img src="image/wordle3.png" alt="Wordle interface states: instructions, two boards mid-game, a game-over modal, and a congratulations modal.">
-            <figcaption>Instructions, play, a loss, and a win.</figcaption>
-          </figure>
+        <p class="section-intro">The rules, the board, and the different game states.</p>
+        <div class="prose">
+          <p>The interface covers the main stages of a game, from the instructions and an active round to a win or a loss that reveals the word. Each state provides clear feedback so players understand what has happened and what to do next.</p>
+          <p>Green, yellow, and grey communicate the same information across the tiles and keyboard, keeping feedback consistent throughout the game. Players can also start a new round after either outcome, revisit the instructions, and use backspace to correct their input.</p>
+        </div>
+        <figure class="figure after-copy">
+          <img src="image/wordle3.png" alt="Wordle interface states: instructions, two boards mid-game, a game-over modal, and a congratulations modal.">
+          <figcaption>Instructions, play, a loss, and a win.</figcaption>
+        </figure>
+      </section>
+
+      <section class="section wide" id="reflection">
+        <p class="ref">05 / Case study</p>
+        <h2 class="section-title">Reflection</h2>
+        <p class="section-intro">What I learned along the way.</p>
+        <div class="prose">
+          <p>Building this game helped me understand how structure, interaction, and visual feedback work together to create a complete experience. The page had to exist before it could respond. Even a simple game requires careful coordination between what users see, what they do, and how the interface responds.</p>
+          <p>It also showed me how important consistency is in interactive design. Feedback needs to be immediate and predictable, especially when players rely on it to make their next decision. Small details, such as consistent colour meanings and clear input states, can make a significant difference to the experience.</p>
+          <p>The project also made me more aware of the challenges of responsive design. A layout that works comfortably on a desktop can feel cramped on a smaller screen. Next time, I would test different screen sizes earlier in the process, while the layout is still easy to adjust.</p>
         </div>
       </section>
 
