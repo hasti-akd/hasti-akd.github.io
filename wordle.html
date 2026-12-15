@@ -75,8 +75,9 @@
         <h2 class="section-title">Foundation</h2>
         <p class="section-intro">Building the structure before the interaction.</p>
         <div class="prose">
-          <p>I started with HTML and CSS to establish the game's layout. This included the letter grid, on-screen keyboard, and the different areas needed to display instructions and game results.</p>
-          <p>The HTML provided the structure, while CSS defined the visual presentation, including typography, colours, spacing, and the layout of the board. This created the foundation for the interactive features that followed.</p>
+          <p>I began by translating Wordle's familiar gameplay into a clear, organised interface. Using HTML, I built the structure around the main elements of the game: the letter grid, on-screen keyboard, and areas for instructions and game feedback.</p>
+          <p>I then used CSS to shape the visual experience, refining typography, colours, spacing, and alignment to keep the interface clean and consistent. I also considered different screen sizes to ensure the game layout remained accessible and easy to use across devices.</p>
+          <p>This provided the foundation for the interactive features and game logic that followed.</p>
         </div>
       </section>
 
@@ -85,9 +86,9 @@
         <h2 class="section-title">Interaction</h2>
         <p class="section-intro">Bringing each guess to life with JavaScript.</p>
         <div class="prose">
-          <p>JavaScript handles the game's logic and interactions. Arrays keep track of the letters and the current state of each round. As players type, the board updates in real time, while input validation prevents words that are not in the accepted word list.</p>
-          <p>After each submission, the game checks the guess against the target word and updates the colours of the tiles and keyboard. Reaching the correct word or running out of attempts triggers the corresponding result modal.</p>
-          <p>I also adapted the layout for different screen sizes, keeping the board and keyboard accessible on both desktop and mobile.</p>
+          <p>JavaScript powers the game's logic, managing player input and the state of each round. Arrays track the letters entered by the player, and the board updates as they type. Input validation ensures that only accepted five-letter words can be submitted.</p>
+          <p>When a guess is submitted, the game compares it with the target word and evaluates each letter, updating the colours of the tiles and on-screen keyboard to provide immediate feedback.</p>
+          <p>The game also handles different outcomes: guessing the correct word triggers a winning state, while using all available attempts reveals the answer and ends the round.</p>
           <a class="btn btn-primary" href="https://hasti-akd.github.io/Wordle/" target="_blank" rel="noopener noreferrer">View site <svg width="16" height="16" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
         </div>
       </section>
