@@ -107,10 +107,120 @@
   margin-inline: auto;
 }
 
+.system-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: min(1248px, calc(100% - 44px));
+  margin-inline: auto;
+  padding-block: 16px;
+}
+
+.system-bar .ref {
+  margin: 0;
+}
+
+.system-bar a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.system-frame {
+  display: block;
+  width: 100%;
+  height: calc(100dvh - 140px);
+  min-height: 640px;
+  border: 0;
+  background: var(--color-warm-paper);
+}
+
 .figure figcaption {
   margin-top: 12px;
   font-size: 14px;
   line-height: 22px;
+}
+
+.personas {
+  width: min(1100px, 100%);
+  margin: 36px auto 0;
+}
+
+.personas-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: repeat(7, auto);
+  row-gap: 16px;
+}
+
+.personas article {
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 7;
+  min-width: 0;
+  padding: 4px 28px 8px;
+}
+
+.personas article + article {
+  border-left: 1px solid var(--rule);
+}
+
+.personas h3 {
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.personas .persona-role,
+.personas h4 {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 16px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-vermilion);
+}
+
+.personas .persona-line {
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 500;
+}
+
+.personas article > p:not(.persona-role),
+.personas li {
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.personas h4 {
+  margin-bottom: 8px;
+}
+
+.personas ul {
+  margin: 0;
+  padding-left: 1.15em;
+}
+
+.personas li + li {
+  margin-top: 6px;
+}
+
+.personas blockquote {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.personas blockquote p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 400;
+  font-style: italic;
 }
 
 .split .copy h3:not(:first-child) {
@@ -142,5 +252,26 @@
 
   .figure {
     padding: 12px;
+  }
+
+  .personas {
+    width: 100%;
+  }
+
+  .personas-grid {
+    grid-template-columns: 1fr;
+    row-gap: 0;
+  }
+
+  .personas article {
+    grid-template-rows: none;
+    grid-row: auto;
+    gap: 16px;
+    padding: 28px 0;
+  }
+
+  .personas article + article {
+    border-left: 0;
+    border-top: 1px solid var(--rule);
   }
 }

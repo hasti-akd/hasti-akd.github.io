@@ -8,7 +8,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;700&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:ital,wght@0,400;0,500;0,700;1,400&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="case.css">
 </head>
@@ -53,7 +53,7 @@
             </div>
             <div>
               <dt>Prototype</dt>
-              <dd><a class="plain" href="https://www.figma.com/proto/ekYsv6Kq3LCKGP9RaSE6Mv/Weder?page-id=1075%3A1490&amp;node-id=1076%3A2996&amp;viewport=1816%2C1857%2C0.14&amp;scaling=scale-down&amp;starting-point-node-id=1076%3A2996" target="_blank" rel="noopener noreferrer">View mobile app prototype</a></dd>
+              <dd><a class="plain" href="weder-prototype.html">View prototype</a></dd>
             </div>
           </dl>
         </div>
@@ -75,14 +75,83 @@
         <h2 class="section-title">Research</h2>
         <p class="section-intro">Understanding the people and the forecasts they need.</p>
         <div class="prose">
-          <p>I began by exploring the features and information people expect from a weather app. I wanted to understand how different needs and daily routines could influence the way people check and use a forecast.</p>
-          <p>I developed three personas to represent different scenarios. Sara, 55, checks the weather each morning and values timely warnings about changing conditions. John, 40, works in construction and needs the next hours, plus a longer view, so he can plan around the weather. Emily, 24, enjoys running outdoors and looks for information such as air quality and UV levels before heading out.</p>
-          <p>These scenarios helped me identify different priorities and consider how one app could support them without overwhelming the experience.</p>
+          <p>I began by exploring the features and information people expect from a weather app. I wanted to understand how different lifestyles, daily routines, and activities shape the way people check and use weather forecasts.</p>
+          <p>To explore these differences, I developed three personas representing distinct user scenarios: everyday weather planning, professional scheduling, and outdoor activities.</p>
+          <p>These scenarios helped me identify different user priorities and consider how a single app could address a range of needs while keeping the experience simple and easy to navigate.</p>
         </div>
-        <figure class="figure after-copy is-centered">
-          <img src="image/persona.png" alt="Three Weder personas: Sara, 55; John, 40; and Emily, 24, each with a short need and a quote.">
-          <figcaption>Sara, John, and Emily, and what each of them needs from a forecast.</figcaption>
-        </figure>
+        <div class="personas">
+          <div class="personas-grid">
+            <article>
+              <h3>Sara, 55</h3>
+              <p class="persona-role">Everyday user</p>
+              <p class="persona-line">Staying prepared for the day.</p>
+              <p>Sara checks the weather every morning before heading out. She wants to avoid unexpected rain and changing conditions without having to constantly check her phone.</p>
+              <div>
+                <h4>Goals</h4>
+                <ul>
+                  <li>Plan her daily activities with confidence.</li>
+                  <li>Avoid unexpected weather changes.</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Needs</h4>
+                <ul>
+                  <li>Accurate, easy-to-understand forecasts.</li>
+                  <li>Timely alerts about rain and changing conditions.</li>
+                </ul>
+              </div>
+              <blockquote>
+                <p>“I want to spend less time checking the weather and know when conditions are about to change.”</p>
+              </blockquote>
+            </article>
+            <article>
+              <h3>John, 40</h3>
+              <p class="persona-role">Professional user</p>
+              <p class="persona-line">Planning work around the weather.</p>
+              <p>As a home builder, John relies on weather forecasts to plan construction schedules. He needs to anticipate changing conditions and potential disruptions well in advance.</p>
+              <div>
+                <h4>Goals</h4>
+                <ul>
+                  <li>Schedule projects around weather conditions.</li>
+                  <li>Anticipate potential weather-related delays.</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Needs</h4>
+                <ul>
+                  <li>Detailed hourly and multi-day forecasts.</li>
+                  <li>Monthly temperature ranges for long-term planning.</li>
+                </ul>
+              </div>
+              <blockquote>
+                <p>“I want to plan my construction work ahead of time based on the weather.”</p>
+              </blockquote>
+            </article>
+            <article>
+              <h3>Emily, 24</h3>
+              <p class="persona-role">Active user</p>
+              <p class="persona-line">Making informed outdoor decisions.</p>
+              <p>As an avid runner, Emily monitors weather conditions before exercising outdoors. She wants more than a basic forecast to understand how environmental conditions might affect her activities.</p>
+              <div>
+                <h4>Goals</h4>
+                <ul>
+                  <li>Find suitable conditions for outdoor exercise.</li>
+                  <li>Make informed decisions about training and performance.</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Needs</h4>
+                <ul>
+                  <li>Air quality and UV index information.</li>
+                  <li>Weather conditions relevant to outdoor exercise.</li>
+                </ul>
+              </div>
+              <blockquote>
+                <p>“I want more detailed information about weather and environmental conditions before heading out for a run.”</p>
+              </blockquote>
+            </article>
+          </div>
+        </div>
       </section>
 
       <section class="section wide" id="structure">
@@ -107,7 +176,7 @@
         <div class="prose">
           <p>I started with low-fidelity wireframes to explore the layout and information hierarchy before moving into high-fidelity designs. My main priority was making current conditions immediately visible while keeping additional information accessible without competing for attention.</p>
           <p>The home screen leads with the temperature and the next few hours. The hourly view opens each hour into more detail. Outdoor indexes cover air quality and the conditions that affect a run. Alerts name a change and how long it lasts. The daily and monthly views compare the days ahead. Each screen builds on the same visual language while serving a distinct purpose.</p>
-          <a class="btn btn-primary" href="https://www.figma.com/proto/ekYsv6Kq3LCKGP9RaSE6Mv/Weder?page-id=1075%3A1490&amp;node-id=1076%3A2996&amp;viewport=1816%2C1857%2C0.14&amp;scaling=scale-down&amp;starting-point-node-id=1076%3A2996" target="_blank" rel="noopener noreferrer">View prototype <svg width="16" height="16" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
+          <a class="btn btn-primary" href="weder-prototype.html">View prototype <svg width="16" height="16" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
         </div>
         <figure class="figure after-copy">
           <img src="image/weder3.png" alt="A board of Weder screens: current temperature, air quality, hourly forecast, notifications, and a monthly calendar.">

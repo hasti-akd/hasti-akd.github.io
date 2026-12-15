@@ -2,7 +2,7 @@
 
 A single-page portfolio for Hasti Akbarideilami, a product designer in Toronto. The page follows the Redesign Portfolio mockups: a hero, selected work, about, photography, and contact, from desktop through a narrow phone width.
 
-Behind My Portfolio is the first selected work and opens the Figma prototype. BeLight, Weder, Wordle, and Elemental open as case studies in the same format.
+Behind My Portfolio opens the design system page. BeLight, Weder, Wordle, and Elemental open as case studies.
 
 ## Run locally
 
